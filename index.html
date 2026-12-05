@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catatan UTS — Workspace Belajar (7 Matkul)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="backdrop-mobile" id="mobileBackdrop"></div>
+
+  <div class="mobile-bar">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <button type="button" class="mobile-bar-btn" id="mobileFoldersBtn">Folder</button>
+      <button type="button" class="mobile-bar-btn" id="mobileBackListBtn" style="display:none;">← Daftar</button>
+    </div>
+    <span style="font-weight:600;font-size:14px;">Catatan UTS</span>
+    <button type="button" class="mobile-bar-btn" id="mobileNewBtn" style="background:var(--brand);border-color:var(--brand);">+ Baru</button>
+  </div>
+
+  <!-- Modal: New Folder -->
+  <div class="modal-backdrop" id="folderModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 class="modal-title">Folder Matkul Baru</h3>
+        <button type="button" class="modal-close" data-close-modal="folderModal">&times;</button>
+      </div>
+      <form id="folderForm">
+        <div class="form-group">
+          <label class="form-label" for="folderNameInput">Nama Mata Kuliah</label>
+          <input class="form-input" id="folderNameInput" type="text" placeholder="Contoh: Konsep TI B (Bu Eka)" required />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="ghost-btn" data-close-modal="folderModal">Batal</button>
+          <button type="submit" class="primary-btn">Buat Folder</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: New Note -->
+  <div class="modal-backdrop" id="noteModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 class="modal-title">Buat Catatan Baru</h3>
+        <button type="button" class="modal-close" data-close-modal="noteModal">&times;</button>
+      </div>
+      <form id="noteForm">
+        <div class="form-group">
+          <label class="form-label" for="noteFolderSelect">Simpan di Folder Matkul</label>
+          <select class="form-select" id="noteFolderSelect" required></select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="noteTitleInput">Judul Catatan</label>
+          <input class="form-input" id="noteTitleInput" type="text" placeholder="Contoh: Rangkuman Pertemuan 9" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="noteTagInput">Tag (pisahkan koma)</label>
+          <input class="form-input" id="noteTagInput" type="text" placeholder="materi, rumus, kisi-kisi" value="materi" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="noteTldrInput">Inti Cepat (1 kalimat)</label>
+          <input class="form-input" id="noteTldrInput" type="text" placeholder="Kesimpulan paling penting dari catatan ini..." />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="noteBodyInput">Isi Catatan (tiap baris jadi poin rapi)</label>
+          <textarea class="form-textarea" id="noteBodyInput" placeholder="Tulis rangkuman atau kisi-kisi di sini..." required></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="ghost-btn" data-close-modal="noteModal">Batal</button>
+          <button type="submit" class="primary-btn">Simpan Catatan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="workspace" id="workspace">
+    <!-- ==================== PANE 1: LEFT RAIL ==================== -->
+    <aside class="rail" id="rail" aria-label="Sidebar Drive dan Buku Catatan">
+      <div class="rail-brand">
+        <div class="rail-brand-left">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <div>
+            <div class="brand-name">Catatan UTS</div>
+            <span class="brand-sub">Drive · 7 Matkul Aktif</span>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="new-note-btn" id="newNoteBtn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Catatan Baru
+      </button>
+
+      <div class="rail-search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" placeholder="Cari lintas 7 matkul..." />
+        <button type="button" class="rail-search-clear" id="searchClear" aria-label="Hapus pencarian">&times;</button>
+      </div>
+
+      <div>
+        <div class="rail-section-head"><span class="rail-label">Pintasan</span></div>
+        <nav class="rail-nav" id="shortcutNav">
+          <button type="button" class="rail-item active" data-filter-type="all" data-filter-val="all">
+            <span class="rail-item-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span class="rail-item-name">Semua Catatan</span>
+            </span>
+            <span class="rail-count" id="countAll">0</span>
+          </button>
+          <button type="button" class="rail-item" data-filter-type="starred" data-filter-val="starred">
+            <span class="rail-item-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span class="rail-item-name">Berbintang</span>
+            </span>
+            <span class="rail-count" id="countStarred">0</span>
+          </button>
+          <button type="button" class="rail-item" data-filter-type="unmastered" data-filter-val="unmastered">
+            <span class="rail-item-left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+              <span class="rail-item-name">Perlu Diulang</span>
+            </span>
+            <span class="rail-count" id="countUnmastered">0</span>
+          </button>
+        </nav>
+      </div>
+
+      <div>
+        <div class="rail-section-head">
+          <span class="rail-label">Folder Matkul</span>
+          <button type="button" class="rail-add-btn" id="newFolderBtn">+ Folder</button>
+        </div>
+        <div class="rail-nav" id="folderNav"></div>
+      </div>
+
+      <div>
+        <div class="rail-section-head"><span class="rail-label">Tag</span></div>
+        <div class="tag-row" id="tagNav"></div>
+      </div>
+
+      <div class="rail-footer">
+        <div class="rail-progress">
+          <div class="rail-progress-top">
+            <span>Sudah Paham</span>
+            <span id="progressText" style="font-family:var(--font-mono);color:var(--brand);">0/0</span>
+          </div>
+          <div class="rail-progress-track">
+            <div class="rail-progress-fill" id="progressBar"></div>
+          </div>
+        </div>
+        <button type="button" class="rail-theme-btn" id="themeToggle">Mode Gelap</button>
+      </div>
+    </aside>
+
+    <!-- ==================== PANE 2: MIDDLE NOTE LIST ==================== -->
+    <section class="note-list-pane" aria-label="Daftar Catatan">
+      <div class="list-header">
+        <h2 class="list-title" id="listHeaderTitle">Semua Catatan</h2>
+        <div class="list-meta-row">
+          <span id="listCountLabel">0 catatan</span>
+          <select class="sort-select" id="sortSelect" aria-label="Urutkan catatan">
+            <option value="order">Urutan Materi</option>
+            <option value="title">Judul A–Z</option>
+            <option value="starred">Berbintang Dulu</option>
+          </select>
+        </div>
+      </div>
+      <div class="note-list-scroll" id="noteListContainer"></div>
+    </section>
+
+    <!-- ==================== PANE 3: NOTE CANVAS ==================== -->
+    <main class="editor-pane" aria-label="Isi Catatan">
+      <div class="editor-toolbar">
+        <div class="drive-breadcrumb" id="editorBreadcrumb">
+          <span>Drive UTS</span> / <strong>KTI C</strong>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="tool-btn" id="starNoteBtn">★ Bintang</button>
+          <button type="button" class="tool-btn" id="masterNoteBtn">✓ Paham</button>
+          <button type="button" class="tool-btn danger-btn" id="deleteNoteBtn" style="display:none;">Hapus</button>
+        </div>
+      </div>
+
+      <div class="editor-scroll">
+        <article class="note-sheet" id="noteSheet"></article>
+      </div>
+    </main>
+  </div>
+
+    <script src="./data/folders.js"></script>
+  <script src="./data/notes-kti-c.js"></script>
+  <script src="./data/notes-digcit.js"></script>
+  <script src="./data/notes-others.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
