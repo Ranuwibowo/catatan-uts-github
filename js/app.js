@@ -58,6 +58,7 @@
       const progressText = document.getElementById('progressText');
       const progressBar = document.getElementById('progressBar');
       const themeToggle = document.getElementById('themeToggle');
+      const themeToggleLabel = document.getElementById('themeToggleLabel');
 
       const listHeaderTitle = document.getElementById('listHeaderTitle');
       const listCountLabel = document.getElementById('listCountLabel');
@@ -94,7 +95,11 @@
 
       function applyTheme(t) {
         document.documentElement.setAttribute('data-theme', t);
-        themeToggle.textContent = t === 'dark' ? 'Mode Terang' : 'Mode Gelap';
+        const isDark = t === 'dark';
+        themeToggleLabel.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.setAttribute('aria-label', isDark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+        document.documentElement.style.colorScheme = t;
         try { window.localStorage.setItem(KEY_THEME, t); } catch (e) {}
       }
 

@@ -38,16 +38,92 @@ window.UTS_NOTES.push(
           order: 2,
           title: 'M8: Konversi Bilangan, Komplemen & Aritmatika Biner',
           tags: ['materi', 'rumus', 'penting'],
-          tldr: 'Komputer mengubah pengurangan menjadi penjumlahan pakai Komplemen 2 (balik semua bit 0↔1 lalu +1 di LSB). Bit tanda paling kiri: 0 = positif, 1 = negatif.',
-          snippet: 'Konversi heksa ke biner (4 bit), aturan komplemen 9/10 & komplemen 1/2, bit bertanda, dan aturan penjumlahan/pengurangan biner.',
+          tldr: 'Ubah basis ke desimal dengan nilai tempat, dari desimal dengan pembagian berulang, dan biner ke oktal/heksa dengan kelompok 3/4 bit. Pengurangan biner dapat memakai komplemen 2.',
+          snippet: 'Panduan langkah demi langkah konversi biner, oktal, desimal, dan heksadesimal; dilengkapi visual nilai tempat, pembagian berulang, dan pengelompokan bit.',
           html: `
-            <h3>1. Konversi Cepat Biner, Oktal, Heksa</h3>
-            <ul>
-              <li><strong>Desimal → Basis lain:</strong> Bagi terus dengan basis tujuan (2, 8, atau 16) lalu baca sisa dari bawah ke atas.</li>
-              <li><strong>Heksa → Biner:</strong> Tiap 1 digit heksa = <strong>4 digit biner</strong>. Contoh: <code>9AF(16) = 1001 1010 1111(2)</code>.</li>
-              <li><strong>Oktal → Biner:</strong> Tiap 1 digit oktal = <strong>3 digit biner</strong>.</li>
-            </ul>
-            <h3>2. Konsep Komplemen (Mengubah Kurang Jadi Tambah)</h3>
+            <h3>1. Kenalan dengan Basis Bilangan</h3>
+            <p><strong>Basis</strong> memberi tahu berapa banyak simbol yang dipakai sebelum nilainya naik ke posisi berikutnya. Ibarat odometer, saat satu posisi melewati digit terakhir (misalnya 9 ke 0), posisinya kembali ke 0 dan digit di sebelah kiri bertambah satu.</p>
+            <div class="base-grid">
+              <div class="base-card"><strong>Desimal · basis 10</strong><span>Digit 0–9</span><code>583<sub>(10)</sub></code></div>
+              <div class="base-card"><strong>Biner · basis 2</strong><span>Digit 0–1</span><code>1011<sub>(2)</sub></code></div>
+              <div class="base-card"><strong>Oktal · basis 8</strong><span>Digit 0–7</span><code>157<sub>(8)</sub></code></div>
+              <div class="base-card"><strong>Heksadesimal · basis 16</strong><span>Digit 0–9 dan A–F</span><code>2F<sub>(16)</sub></code></div>
+            </div>
+            <div class="analogy-box"><strong>Ingat:</strong> A pada heksadesimal bernilai 10, B = 11, C = 12, D = 13, E = 14, dan F = 15. Angka kecil dalam tanda kurung menunjukkan basisnya, jadi <code>10<sub>(2)</sub></code> bukan sepuluh desimal—nilainya dua.</div>
+
+            <h3>2. Basis Apa Pun → Desimal: Gunakan Nilai Tempat</h3>
+            <p>Kalikan setiap digit dengan basis yang dipangkatkan sesuai posisinya. Posisi paling kanan selalu pangkat 0; semakin ke kiri, pangkatnya naik satu.</p>
+            <div class="conversion-visual">
+              <div class="visual-title">Contoh: ubah 110101<sub>(2)</sub> ke desimal</div>
+              <div class="place-row"><span>Digit</span><b>1</b><b>1</b><b>0</b><b>1</b><b>0</b><b>1</b></div>
+              <div class="place-row"><span>Nilai tempat</span><b>2<sup>5</sup></b><b>2<sup>4</sup></b><b>2<sup>3</sup></b><b>2<sup>2</sup></b><b>2<sup>1</sup></b><b>2<sup>0</sup></b></div>
+              <div class="place-row"><span>Hasil kali</span><b>32</b><b>16</b><b>0</b><b>4</b><b>0</b><b>1</b></div>
+              <div class="visual-result">32 + 16 + 0 + 4 + 0 + 1 = <strong>53<sub>(10)</sub></strong></div>
+            </div>
+            <p>Aturan yang sama berlaku untuk basis lain. Contoh: <code>57<sub>(8)</sub> = 5×8 + 7×1 = 47<sub>(10)</sub></code>; <code>2F<sub>(16)</sub> = 2×16 + 15×1 = 47<sub>(10)</sub></code>.</p>
+
+            <h3>3. Desimal → Biner, Oktal, atau Heksa: Bagi Berulang</h3>
+            <p><strong>Langkahnya:</strong> bagi angka dengan basis tujuan, catat sisanya, lalu bagi hasil bagi tersebut lagi. Berhenti saat hasil bagi 0. <strong>Baca sisa dari bawah ke atas</strong> untuk mendapatkan jawaban.</p>
+            <div class="base-example-grid">
+              <div class="conversion-visual">
+                <div class="visual-title">45<sub>(10)</sub> → biner (bagi 2)</div>
+                <table class="division-table"><tbody>
+                  <tr><td>45 ÷ 2</td><td>22</td><td>sisa 1</td></tr>
+                  <tr><td>22 ÷ 2</td><td>11</td><td>sisa 0</td></tr>
+                  <tr><td>11 ÷ 2</td><td>5</td><td>sisa 1</td></tr>
+                  <tr><td>5 ÷ 2</td><td>2</td><td>sisa 1</td></tr>
+                  <tr><td>2 ÷ 2</td><td>1</td><td>sisa 0</td></tr>
+                  <tr><td>1 ÷ 2</td><td>0</td><td>sisa 1</td></tr>
+                </tbody></table>
+                <div class="visual-result">Baca sisa dari bawah ↑ <strong>101101<sub>(2)</sub></strong></div>
+              </div>
+              <div class="conversion-visual">
+                <div class="visual-title">400<sub>(10)</sub> → oktal (bagi 8)</div>
+                <table class="division-table"><tbody>
+                  <tr><td>400 ÷ 8</td><td>50</td><td>sisa 0</td></tr>
+                  <tr><td>50 ÷ 8</td><td>6</td><td>sisa 2</td></tr>
+                  <tr><td>6 ÷ 8</td><td>0</td><td>sisa 6</td></tr>
+                </tbody></table>
+                <div class="visual-result">Baca sisa dari bawah ↑ <strong>620<sub>(8)</sub></strong></div>
+              </div>
+              <div class="conversion-visual">
+                <div class="visual-title">1998<sub>(10)</sub> → heksa (bagi 16)</div>
+                <table class="division-table"><tbody>
+                  <tr><td>1998 ÷ 16</td><td>124</td><td>sisa 14 = E</td></tr>
+                  <tr><td>124 ÷ 16</td><td>7</td><td>sisa 12 = C</td></tr>
+                  <tr><td>7 ÷ 16</td><td>0</td><td>sisa 7</td></tr>
+                </tbody></table>
+                <div class="visual-result">Baca sisa dari bawah ↑ <strong>7CE<sub>(16)</sub></strong></div>
+              </div>
+            </div>
+
+            <h3>4. Biner ↔ Oktal/Heksa: Kelompokkan Bit</h3>
+            <p>Karena <strong>8 = 2<sup>3</sup></strong>, satu digit oktal setara dengan 3 bit. Karena <strong>16 = 2<sup>4</sup></strong>, satu digit heksa setara dengan 4 bit. Untuk biner ke basis lain, kelompokkan mulai dari kanan; jika kelompok paling kiri kurang, tambahkan nol di depannya.</p>
+            <div class="conversion-visual">
+              <div class="visual-title">Biner → oktal: kelompokkan per 3 bit</div>
+              <div class="grouping-row"><span class="bit-group">110</span><span class="bit-group">101</span><span class="bit-group">001</span><span class="group-arrow">→</span><span class="bit-group group-answer">6</span><span class="bit-group group-answer">5</span><span class="bit-group group-answer">1</span></div>
+              <p><code>110 101 001<sub>(2)</sub> = 651<sub>(8)</sub></code> (setiap kelompok dibaca sebagai satu digit oktal).</p>
+            </div>
+            <div class="conversion-visual">
+              <div class="visual-title">Biner → heksa: kelompokkan per 4 bit</div>
+              <div class="grouping-row"><span class="bit-group">1001</span><span class="bit-group">1010</span><span class="group-arrow">→</span><span class="bit-group group-answer">9</span><span class="bit-group group-answer">A</span></div>
+              <p><code>1001 1010<sub>(2)</sub> = 9A<sub>(16)</sub></code>; kelompok <code>1010</code> bernilai 10 desimal, yaitu A heksadesimal.</p>
+            </div>
+            <div class="conversion-visual">
+              <div class="visual-title">Heksa → biner: ubah tiap digit menjadi tepat 4 bit</div>
+              <div class="grouping-row"><span class="bit-group">9</span><span class="bit-group">A</span><span class="bit-group">F</span><span class="group-arrow">→</span><span class="bit-group group-answer">1001</span><span class="bit-group group-answer">1010</span><span class="bit-group group-answer">1111</span></div>
+              <p><code>9AF<sub>(16)</sub> = 1001 1010 1111<sub>(2)</sub></code>, seperti contoh pada materi kuliah. Untuk oktal, caranya sama tetapi setiap digit diubah menjadi tepat 3 bit: <code>257<sub>(8)</sub> = 010 101 111<sub>(2)</sub> = 10101111<sub>(2)</sub></code>.</p>
+            </div>
+            <div class="warn-box"><strong>Jangan tertukar:</strong> Saat mengubah <em>biner ke</em> oktal/heksa, kelompokkan bit dari kanan dan tambahkan nol hanya di sisi kiri bila perlu. Saat mengubah <em>oktal/heksa ke</em> biner, setiap digit harus punya lebar tetap: 3 bit untuk oktal, 4 bit untuk heksa.</div>
+
+            <h3>5. Ringkasan: Pilih Jalur yang Paling Mudah</h3>
+            <div class="conversion-flow" aria-label="Alur memilih metode konversi">
+              <span class="flow-node">Biner</span><span class="flow-arrow">⇄</span><span class="flow-node">Oktal / Heksa</span><span class="flow-note">kelompokkan 3 / 4 bit</span>
+              <span class="flow-node">Basis apa pun</span><span class="flow-arrow">→</span><span class="flow-node">Desimal</span><span class="flow-note">kalikan digit × basis<sup>posisi</sup></span>
+              <span class="flow-node">Desimal</span><span class="flow-arrow">→</span><span class="flow-node">Basis tujuan</span><span class="flow-note">bagi berulang, baca sisa dari bawah</span>
+            </div>
+
+            <h3>6. Konsep Komplemen (Mengubah Kurang Jadi Tambah)</h3>
             <div class="two-col">
               <div class="sub-card">
                 <h4>Desimal: Komplemen 9 &amp; 10</h4>
@@ -64,7 +140,7 @@ window.UTS_NOTES.push(
                 </ul>
               </div>
             </div>
-            <h3>3. Bit Bertanda &amp; Aritmatika Biner</h3>
+            <h3>7. Bit Bertanda &amp; Aritmatika Biner</h3>
             <ul>
               <li><strong>Bit Tanda (MSB paling kiri):</strong> <code>0</code> = Positif, <code>1</code> = Negatif. Contoh <code>+45 = 0101101</code>, sedangkan <code>-45 = 1010011</code> (komplemen-2).</li>
               <li><strong>Penjumlahan Biner:</strong> <code>0+0=0</code>, <code>0+1=1</code>, <code>1+0=1</code>, <code>1+1=0 (carry 1)</code>.</li>
