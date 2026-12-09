@@ -6,7 +6,7 @@ window.UTS_FOLDERS = [
         { id: 'digcit', name: 'Digital Citizenship (Bu Meta)' },
         { id: 'pbed', name: 'Bisnis & Eko Digital (Bu Kartika)' },
         { id: 'mtk', name: 'Matematika (Bu Alona)' },
-        { id: 'algo', name: 'Algoritma 1A & 1C' },
+        { id: 'algo', name: 'Algoritma 1A, 1B & 1C' },
         { id: 'fisika', name: 'Fisika Dasar (Pak Ario)' }
       ];
 

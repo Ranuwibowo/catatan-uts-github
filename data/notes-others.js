@@ -346,7 +346,7 @@ window.UTS_NOTES.push(
           `
         },
 
-        // ==================== 6. ALGORITMA 1A & 1C ====================
+        // ==================== 6. ALGORITMA 1A, 1B & 1C ====================
         {
           id: 'algo-loop',
           folderId: 'algo',
@@ -429,6 +429,185 @@ PRINT Q(1,2)   'Hasil: 3 (baris 1, kolom 2)</div>
             </div>
           `
         },
+                {
+                  id: 'algo-1b-basics',
+                  folderId: 'algo',
+                  order: 4,
+                  title: 'Algo 1B: Dasar BASIC, Variabel & I/O',
+                  tags: ['materi', 'kode'],
+                  tldr: 'Program BASIC menerima data, mengolahnya, lalu menampilkan hasil. Kenali variabel, operator, INPUT, PRINT, serta pasangan DATA dan READ.',
+                  snippet: 'Dasar pemrograman BASIC, alur input-proses-output, variabel dan konstanta, operator aritmatika, serta statement INPUT/PRINT/DATA/READ.',
+                  html: `
+                    <h3>1. Gambaran Dasar Program</h3>
+                    <p><strong>Pemrograman</strong> adalah menyusun instruksi agar komputer menyelesaikan suatu masalah. Pola sederhana program adalah <strong>Input → Proses → Output</strong>: data dimasukkan, diolah, lalu hasilnya ditampilkan.</p>
+                    <div class="conversion-flow" aria-label="Alur dasar program">
+                      <span class="flow-node">INPUT</span><span class="flow-arrow">→</span>
+                      <span class="flow-node">Proses dengan variabel dan operator</span><span class="flow-arrow">→</span>
+                      <span class="flow-node">PRINT</span>
+                    </div>
+                    <p>BASIC adalah singkatan dari <em>Beginner's All-purpose Symbolic Instruction Code</em>. Sintaksnya dirancang agar relatif mudah dipelajari. Contoh lingkungan BASIC yang dibahas di materi antara lain GW-BASIC dan QuickBASIC; perkembangan berikutnya mencakup Visual Basic.</p>
+
+                    <h3>2. Variabel, Konstanta &amp; Operator</h3>
+                    <div class="two-col">
+                      <div class="sub-card">
+                        <h4>Tempat menyimpan nilai</h4>
+                        <ul>
+                          <li><strong>Variabel</strong> menyimpan nilai yang bisa berubah, misalnya <code>UMUR = 20</code> lalu <code>UMUR = 21</code>.</li>
+                          <li><strong>Konstanta</strong> adalah nilai yang ditetapkan dan dimaksudkan tetap, misalnya <code>PI = 3.14159</code>.</li>
+                          <li>Nama variabel berakhiran <code>$</code> digunakan untuk data teks, misalnya <code>NAMA$</code>.</li>
+                        </ul>
+                      </div>
+                      <div class="sub-card">
+                        <h4>Operator aritmatika</h4>
+                        <div class="pill-row">
+                          <span class="pill-item"><code>+</code> tambah</span><span class="pill-item"><code>-</code> kurang</span>
+                          <span class="pill-item"><code>*</code> kali</span><span class="pill-item"><code>/</code> bagi</span>
+                          <span class="pill-item"><code>^</code> pangkat</span>
+                        </div>
+                        <p>Ekspresi menggabungkan nilai dan operator, misalnya <code>(A + B) * 2</code>.</p>
+                      </div>
+                    </div>
+
+                    <h3>3. Statement Input dan Output</h3>
+                    <ul>
+                      <li><strong><code>INPUT</code>:</strong> meminta data dari pengguna dan menyimpannya ke variabel.</li>
+                      <li><strong><code>PRINT</code>:</strong> menampilkan teks atau nilai. Titik koma membantu menyambung beberapa bagian pada satu baris.</li>
+                      <li><strong><code>DATA</code> dan <code>READ</code>:</strong> <code>DATA</code> menuliskan nilai tetap di dalam program; <code>READ</code> mengambil nilai-nilai itu secara berurutan.</li>
+                      <li><strong><code>CLS</code></strong> membersihkan layar, sedangkan <strong><code>END</code></strong> menandai akhir program.</li>
+                    </ul>
+                    <div class="code-block">CLS
+        INPUT "Nama Anda: "; NAMA$
+        INPUT "Nilai tugas: "; NILAI
+        HASIL = NILAI + 5
+        PRINT "Halo "; NAMA$
+        PRINT "Nilai setelah bonus: "; HASIL
+        END</div>
+                    <p>Jika nama yang dimasukkan <code>Andi</code> dan nilai tugas <code>80</code>, program menyimpan nama dan angka pada variabel, menghitung <code>80 + 5</code>, lalu menampilkan nilai <code>85</code>.</p>
+                    <div class="code-block">DATA 10, 20, 30
+        READ A, B, C
+        PRINT A; B; C
+        END</div>
+                    <p>Pada contoh kedua, <code>READ</code> mengambil isi <code>DATA</code> sesuai urutan: nilai pertama masuk ke <code>A</code>, kedua ke <code>B</code>, dan ketiga ke <code>C</code>.</p>
+                  `
+                },
+                {
+                  id: 'algo-1b-branching',
+                  folderId: 'algo',
+                  order: 5,
+                  title: 'Algo 1B: Percabangan IF...THEN & SELECT CASE',
+                  tags: ['materi', 'kode'],
+                  tldr: 'Gunakan IF untuk menguji kondisi; pilih IF satu baris untuk keputusan singkat dan blok IF/ELSEIF untuk beberapa kondisi. SELECT CASE cocok untuk banyak pilihan dari satu nilai.',
+                  snippet: 'Perbandingan IF...THEN...ELSE satu baris dan banyak baris, operator relasi/logika, SELECT CASE, rentang nilai, serta contoh pilihan menu dan nilai.',
+                  html: `
+                    <h3>1. Apa Itu Percabangan?</h3>
+                    <p>Percabangan membuat program memilih tindakan berdasarkan kondisi. Kondisi biasanya menghasilkan <strong>benar</strong> atau <strong>salah</strong>.</p>
+                    <div class="note-table-wrap">
+                      <table>
+                        <thead><tr><th>Jenis operator</th><th>Contoh</th><th>Makna</th></tr></thead>
+                        <tbody>
+                          <tr><td>Perbandingan</td><td><code>=</code>, <code>&lt;&gt;</code>, <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code>, <code>&gt;=</code></td><td>Membandingkan dua nilai.</td></tr>
+                          <tr><td>Logika</td><td><code>AND</code>, <code>OR</code>, <code>NOT</code></td><td>Menggabungkan atau membalik kondisi.</td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <h3>2. IF Satu Baris: Keputusan Sederhana</h3>
+                    <p>Bentuk ringkas ini cocok saat setiap hasil hanya menjalankan satu statement:</p>
+                    <div class="code-block">IF NILAI &gt;= 60 THEN PRINT "Lulus" ELSE PRINT "Belum lulus"</div>
+                    <p>Jika bagian <code>ELSE</code> tidak ditulis, program tidak melakukan tindakan alternatif ketika kondisinya salah.</p>
+
+                    <h3>3. IF Blok: Beberapa Kondisi</h3>
+                    <p>Gunakan <code>ELSEIF</code> saat ada beberapa rentang atau syarat. Tutup blok dengan <code>END IF</code>.</p>
+                    <div class="code-block">IF NILAI &gt;= 80 THEN
+          HURUF$ = "A"
+        ELSEIF NILAI &gt;= 70 THEN
+          HURUF$ = "B"
+        ELSEIF NILAI &gt;= 60 THEN
+          HURUF$ = "C"
+        ELSE
+          HURUF$ = "D"
+        END IF
+        PRINT "Nilai huruf: "; HURUF$</div>
+                    <p>Kondisi diperiksa dari atas ke bawah. Begitu satu kondisi benar, bloknya dijalankan dan pilihan berikutnya dilewati. Karena itu, susun batas nilai dari yang tertinggi ke yang lebih rendah.</p>
+
+                    <h3>4. SELECT CASE: Banyak Pilihan dari Satu Nilai</h3>
+                    <p>Jika satu variabel dibandingkan dengan beberapa pilihan tertentu, <code>SELECT CASE</code> sering lebih mudah dibaca daripada banyak <code>ELSEIF</code>.</p>
+                    <div class="code-block">INPUT "Pilih menu (1-3): "; PIL%
+        SELECT CASE PIL%
+          CASE 1
+            PRINT "Nasi Soto Ayam"
+          CASE 2
+            PRINT "Nasi Rames"
+          CASE 3
+            PRINT "Nasi Gudeg"
+          CASE ELSE
+            PRINT "Pilihan tidak tersedia"
+        END SELECT</div>
+                    <p><code>CASE ELSE</code> menangani nilai yang tidak cocok dengan pilihan di atas. Untuk rentang, BASIC juga mendukung bentuk seperti <code>CASE 60 TO 79</code>; pastikan rentang yang lebih kecil tidak tumpang tindih dengan rentang lainnya.</p>
+                    <div class="analogy-box"><strong>Pilih yang mana?</strong> Gunakan <code>IF</code> untuk kondisi logis atau rentang yang berbeda-beda. Gunakan <code>SELECT CASE</code> ketika satu ekspresi—misalnya nomor menu—dicocokkan dengan beberapa nilai atau rentang.</div>
+                  `
+                },
+                {
+                  id: 'algo-1b-loops-data',
+                  folderId: 'algo',
+                  order: 6,
+                  title: 'Algo 1B: Perulangan FOR-NEXT & DATA/READ',
+                  tags: ['materi', 'kode'],
+                  tldr: 'FOR-NEXT mengulang instruksi dengan variabel penghitung dan batas yang jelas. STEP mengatur kenaikan/penurunan, DATA/READ memasok data berurutan, dan loop bersarang menyelesaikan loop terdalam terlebih dahulu.',
+                  snippet: 'Perulangan tunggal, STEP positif/negatif, penghitung, EXIT FOR, membaca DATA berulang dengan READ, dan nested loop.',
+                  html: `
+                    <h3>1. FOR-NEXT: Ulangi Instruksi dengan Batas</h3>
+                    <p>Perintah di antara <code>FOR</code> dan <code>NEXT</code> dijalankan berulang untuk setiap nilai variabel penghitung.</p>
+                    <div class="code-block">FOR I = 1 TO 5
+          PRINT "KOMPUTER"
+        NEXT I</div>
+                    <p>Nilai <code>I</code> berjalan dari 1 sampai 5, sehingga teks dicetak lima kali. Nama variabel pada <code>NEXT</code> sebaiknya sama dengan variabel pada <code>FOR</code>.</p>
+                    <div class="two-col">
+                      <div class="sub-card">
+                        <h4>Langkah maju</h4>
+                        <div class="code-block">FOR K = 1 TO 9 STEP 2
+          PRINT K
+        NEXT K</div>
+                        <p>Nilai yang dicetak: <code>1, 3, 5, 7, 9</code>.</p>
+                      </div>
+                      <div class="sub-card">
+                        <h4>Langkah mundur</h4>
+                        <div class="code-block">FOR K = 10 TO 2 STEP -2
+          PRINT K
+        NEXT K</div>
+                        <p>Nilai yang dicetak: <code>10, 8, 6, 4, 2</code>. Untuk hitung mundur, gunakan <code>STEP</code> negatif.</p>
+                      </div>
+                    </div>
+
+                    <h3>2. Menghitung Banyaknya Pengulangan</h3>
+                    <p>Variabel penghitung (<em>counter</em>) dapat digunakan untuk mengetahui urutan putaran. Berhentilah saat batas tercapai agar pengulangan tidak berlangsung lebih lama dari yang diperlukan.</p>
+                    <div class="code-block">COUNTER = 1
+        FOR I = 1 TO 10
+          PRINT "Putaran ke"; COUNTER
+          COUNTER = COUNTER + 1
+        NEXT I</div>
+                    <p>Di QuickBASIC, <code>EXIT FOR</code> dapat menghentikan loop lebih awal jika syarat tertentu terpenuhi.</p>
+
+                    <h3>3. DATA dan READ di Dalam Loop</h3>
+                    <p><code>READ</code> mengambil item <code>DATA</code> berikutnya setiap kali dijalankan. Memasukkannya ke dalam loop memudahkan membaca banyak data satu per satu.</p>
+                    <div class="code-block">DATA 3, 70, 85, 90
+        READ JUMLAH
+        FOR I = 1 TO JUMLAH
+          READ NILAI
+          PRINT "Nilai ke"; I; " = "; NILAI
+        NEXT I</div>
+                    <p>Angka pertama pada <code>DATA</code> adalah jumlah data yang akan dibaca: <code>JUMLAH</code> mendapat 3, kemudian tiga nilai berikutnya dibaca bergiliran.</p>
+
+                    <h3>4. Nested Loop (Perulangan Bersarang)</h3>
+                    <p>Nested loop adalah loop yang berada di dalam loop lain. Untuk setiap satu putaran loop luar, loop dalam berjalan sampai selesai.</p>
+                    <div class="code-block">FOR BARIS = 1 TO 3
+          FOR KOLOM = 1 TO 2
+            PRINT BARIS; KOLOM
+          NEXT KOLOM
+        NEXT BARIS</div>
+                    <div class="warn-box"><strong>Perhatikan:</strong> gunakan variabel kontrol yang berbeda untuk loop dalam dan luar, dan tutup loop dalam terlebih dahulu. Pasangan <code>FOR</code>/<code>NEXT</code> tidak boleh saling berpotongan.</div>
+                  `
+                },
 
         // ==================== 7. FISIKA DASAR (Pak Ario) ====================
         {

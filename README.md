@@ -12,7 +12,7 @@ Web catatan kuliah dengan tampilan 3 panel ala Evernote dan pengelompokan folder
 │   ├── folders.js          # Daftar folder matkul & data toolbar Font Word
 │   ├── notes-kti-c.js      # Catatan KTI C (Bu Gifari)
 │   ├── notes-digcit.js     # Catatan Digital Citizenship (Bu Meta)
-│   └── notes-others.js     # Konsep TI A, PBED, Matematika, Algo 1A/1C, Fisika
+│   └── notes-others.js     # Konsep TI A, PBED, Matematika, Algo 1A/1B/1C, Fisika
 └── js/
     └── app.js              # Logika pencarian, filter, progres, & catatan pribadi
 ```
