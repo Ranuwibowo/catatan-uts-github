@@ -757,8 +757,9 @@
 
     @media (max-width: 1020px) {
       .workspace { grid-template-columns: 280px minmax(0, 1fr); }
-      .rail { position: fixed; left: -275px; top: 0; width: 262px; z-index: 50; transition: left 0.2s ease; }
+      .rail { position: fixed; left: -275px; top: 0; width: 262px; height: 100dvh; z-index: 50; transition: left 0.2s ease; }
       .rail.open { left: 0; }
+      .rail-footer { position: sticky; bottom: 0; z-index: 1; background: var(--rail-bg); padding-bottom: max(12px, env(safe-area-inset-bottom)); }
       .mobile-bar { display: flex; }
       .note-list-pane, .editor-pane { height: calc(100vh - 49px); }
     }
