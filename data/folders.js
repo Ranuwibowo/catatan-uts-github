@@ -2,11 +2,12 @@
 // Untuk menambah matkul baru secara permanen, tambahkan objek { id, name } di bawah ini.
 window.UTS_FOLDERS = [
         { id: 'kti-c', name: 'KTI C (Bu Gifari)' },
-        { id: 'kti-a', name: 'Konsep TI A (Bu Riski)' },
+        { id: 'kti-a', name: 'KTI A (Bu Riski)' },
         { id: 'digcit', name: 'Digital Citizenship (Bu Meta)' },
         { id: 'pbed', name: 'Bisnis & Eko Digital (Bu Kartika)' },
         { id: 'mtk', name: 'Matematika (Bu Alona)' },
         { id: 'algo', name: 'Algoritma 1A, 1B & 1C' },
+        { id: 'kti-b', name: 'KTI B (Bu Eka)' },
         { id: 'fisika', name: 'Fisika Dasar (Pak Ario)' }
       ];
 

@@ -609,7 +609,355 @@ PRINT Q(1,2)   'Hasil: 3 (baris 1, kolom 2)</div>
                   `
                 },
 
-        // ==================== 7. FISIKA DASAR (Pak Ario) ====================
+        // ==================== 7. KTI B (Bu Eka) ====================
+        {
+          id: 'kti-b-materi-2',
+          folderId: 'kti-b',
+          order: 2,
+          title: 'Materi 2: Performa Komputer & Tujuan Pengukuran',
+          tags: ['materi', 'penting', 'performa'],
+          tldr: 'Pengukuran performa digunakan untuk mendeteksi masalah, mengoptimalkan produktivitas, dan memutuskan komponen mana yang perlu ditingkatkan.',
+          snippet: 'Tujuan pengukuran performa, bottleneck, overheating, optimasi beban kerja, dan dasar keputusan upgrade hardware.',
+          html: `
+            <h3>1. Tujuan Pengukuran Performa</h3>
+            <div class="pill-row">
+              <span class="pill-item">Deteksi masalah sejak dini</span>
+              <span class="pill-item">Optimasi produktivitas</span>
+              <span class="pill-item">Dasar keputusan upgrade</span>
+            </div>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Tujuan</th><th>Fokus Analisis</th><th>Output Keputusan</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Identifikasi masalah</strong></td><td><em>Overheating</em>, bottleneck RAM, penurunan clock CPU, atau kinerja disk tidak stabil</td><td>Penyebab awal dan komponen yang bermasalah</td></tr>
+                  <tr><td><strong>Optimasi produktivitas</strong></td><td>Beban aplikasi terhadap CPU, RAM, disk, GPU, dan jaringan</td><td>Penyesuaian beban kerja dan konfigurasi sistem</td></tr>
+                  <tr><td><strong>Persiapan upgrade</strong></td><td>Kapasitas dan batas spesifikasi CPU, RAM, GPU, serta storage</td><td>Prioritas komponen yang perlu diganti atau ditambah</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3>2. Gejala yang Perlu Dibaca dari Sistem</h3>
+            <ul>
+              <li><strong>Suhu meningkat tidak wajar:</strong> Periksa pendinginan, debu, airflow, dan suhu komponen.</li>
+              <li><strong>RAM selalu hampir penuh:</strong> Ada kemungkinan aplikasi berat atau <em>memory leak</em>.</li>
+              <li><strong>CPU sering 100%:</strong> Periksa apakah beban aplikasi melampaui kapasitas, ada malware, atau terjadi bottleneck.</li>
+              <li><strong>Disk lambat saat baca/tulis:</strong> Periksa penggunaan disk, fragmentasi/fitur lama, atau kapasitas penyimpanan hampir habis.</li>
+              <li><strong>GPU lemah pada aplikasi grafis:</strong> Bandingkan beban grafis, suhu, frekuensi, dan spesifikasi GPU.</li>
+            </ul>
+            <div class="analogy-box"><strong>Prinsip:</strong> performa tidak ditentukan satu komponen saja. Sebuah sistem bisa lambat karena komponen terlemah menjadi bottleneck meskipun komponen lain sangat kuat.</div>
+          `
+        },
+        {
+          id: 'kti-b-materi-3',
+          folderId: 'kti-b',
+          order: 3,
+          title: 'Materi 3: Control Panel, Task Manager & Benchmarking',
+          tags: ['materi', 'penting', 'hardware'],
+          tldr: 'Control Panel mengatur sistem, Task Manager memantau resource real-time, dan benchmark membandingkan performa dengan hasil terukur serta spesifikasi pabrikan.',
+          snippet: 'Akses Task Manager, tab monitoring, klasifikasi benchmark, tools populer, DLL, hingga alur analisis dan optimasi hardware.',
+          html: `
+            <h3>1. Control Panel Windows</h3>
+            <p><strong>Control Panel</strong> adalah antarmuka GUI pusat untuk konfigurasi, kontrol, dan pemantauan sistem tanpa harus menggunakan CLI langsung.</p>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Kategori</th><th>Informasi atau Tindakan Utama</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>System &amp; Security / Hardware</strong></td><td>Cek CPU (tipe, kecepatan, core), RAM (kapasitas dan tipe), HDD/SSD (ukuran dan kecepatan), serta GPU <em>integrated</em> atau <em>dedicated</em>.</td></tr>
+                  <tr><td><strong>Network &amp; Internet</strong></td><td>Konfigurasi perangkat dan konektivitas jaringan.</td></tr>
+                  <tr><td><strong>Programs</strong></td><td>Install/uninstall aplikasi dan mengelola fitur Windows.</td></tr>
+                  <tr><td><strong>User Accounts</strong></td><td>Pengaturan akun pengguna dan hak akses.</td></tr>
+                  <tr><td><strong>Clock and Region</strong></td><td>Atur waktu, tanggal, zona, dan format regional.</td></tr>
+                  <tr><td><strong>Appearance &amp; Ease of Access</strong></td><td>Sesuaikan tampilan, tema, dan kemudahan akses.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>2. Task Manager: Shortcut &amp; Tab Utama</h3>
+            <p>Task Manager memonitor <em>resource real-time</em> dan mengontrol proses aktif. Shortcut tercepat adalah <code>Ctrl + Shift + Esc</code>; alternatifnya <code>Ctrl + Alt + Del</code>, <code>Win + X</code>, klik kanan Taskbar, atau gunakan Search bar.</p>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Tab</th><th>Fungsi dan Penjelasan Praktis</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Processes</strong></td><td>Melihat aplikasi/proses background serta konsumsi CPU, memory, disk, network, dan GPU. <strong>End Task</strong> dipakai untuk memaksa tutup aplikasi hang atau <em>not responding</em>.</td></tr>
+                  <tr><td><strong>Performance</strong></td><td>Grafik penggunaan CPU, RAM, disk, GPU, dan network. Pada Windows 11, beberapa informasi suhu GPU juga dapat tersedia.</td></tr>
+                  <tr><td><strong>App History</strong></td><td>Riwayat konsumsi resource aplikasi dari waktu ke waktu.</td></tr>
+                  <tr><td><strong>Startup</strong></td><td>Mematikan atau mengaktifkan aplikasi yang berjalan saat boot untuk mempercepat waktu startup.</td></tr>
+                  <tr><td><strong>Users</strong></td><td>Memantau akun aktif dan konsumsi resource per user.</td></tr>
+                  <tr><td><strong>Details</strong></td><td>Informasi teknis proses seperti PID, status, dan priority.</td></tr>
+                  <tr><td><strong>Services</strong></td><td>Melihat dan mengontrol layanan latar belakang: Start atau Stop.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="warn-box"><strong>Manfaat keamanan:</strong> proses mencurigakan atau konsumsi resource tidak wajar bisa menjadi indikasi malware/virus. Jangan mematikan proses sebelum memahami fungsi dan asalnya.</div>
+
+            <h3>3. Software Benchmarking &amp; Monitoring</h3>
+            <p><strong>Benchmark</strong> mengukur performa, stabilitas, dan efisiensi hardware secara terukur. Hasilnya perlu dibandingkan dengan spesifikasi pabrikan dan hasil sebelumnya.</p>
+            <div class="base-grid">
+              <div class="base-card"><strong>Sintesis</strong><span>Skor performa sistem secara umum</span></div>
+              <div class="base-card"><strong>Workload</strong><span>Simulasi gaming, 3D, atau kompresi</span></div>
+              <div class="base-card"><strong>Mikro-Benchmark</strong><span>Tes spesifik CPU, GPU, RAM, atau storage</span></div>
+              <div class="base-card"><strong>Stress Test</strong><span>Menguji stabilitas pada beban berat</span></div>
+            </div>
+
+            <h3>4. Alat Pengujian dan Identifikasi</h3>
+            <div class="two-col">
+              <div class="sub-card">
+                <h4>Benchmark &amp; stress test</h4>
+                <ul>
+                  <li><strong>NovaBench:</strong> Pengujian ringkas menyeluruh untuk CPU, GPU, RAM, dan storage.</li>
+                  <li><strong>Cinebench:</strong> Membandingkan performa CPU melalui rendering 3D intensif.</li>
+                  <li><strong>AIDA64:</strong> Diagnostik hardware mendalam serta stress test CPU, RAM, dan storage.</li>
+                  <li><strong>MSI Afterburner:</strong> Monitoring, overclocking GPU, pengaturan kipas, suhu, dan FPS.</li>
+                </ul>
+              </div>
+              <div class="sub-card">
+                <h4>Identifikasi &amp; sensor (bukan benchmark)</h4>
+                <ul>
+                  <li><strong>CPU-Z:</strong> Spesifikasi detail CPU, motherboard, dan RAM.</li>
+                  <li><strong>GPU-Z:</strong> Spesifikasi dan sensor GPU: suhu serta frekuensi.</li>
+                  <li><strong>HWiNFO:</strong> Sensor lengkap: suhu, voltase, dan RPM kipas.</li>
+                </ul>
+              </div>
+            </div>
+            <p><strong>DLL (<em>Dynamic Link Library</em>):</strong> bukan software benchmark. DLL adalah pustaka instruksi/berkas pendukung yang dibutuhkan aplikasi lain agar dapat berjalan.</p>
+
+            <h3>5. Alur Analisis &amp; Optimasi</h3>
+            <div class="conversion-flow" aria-label="Alur benchmarking dan optimasi">
+              <span class="flow-node">Benchmark</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Skor terendah</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Bandingkan spesifikasi</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Pantau tren</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Optimasi/upgrade</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Re-benchmark</span>
+            </div>
+            <p>Optimasi dapat berupa membersihkan debu dan memperbaiki airflow, menutup aplikasi background, menurunkan beban, atau mengganti/menambah hardware. Setelah perubahan, jalankan pengujian lagi untuk memastikan hasilnya benar-benar meningkat.</p>
+
+            <h3>6. Tiga Pilar Sistem Komputer</h3>
+            <div class="base-grid">
+              <div class="base-card"><strong>Hardware</strong><span>Komponen fisik yang menjalankan proses</span></div>
+              <div class="base-card"><strong>Software</strong><span>Program dan instruksi yang mengatur sistem</span></div>
+              <div class="base-card"><strong>Brainware</strong><span>Pengembang, operator, analis, dan pengambil keputusan</span></div>
+            </div>
+            <p>Ketiganya harus sinergi: hardware yang kuat tetap membutuhkan software efisien dan brainware yang tepat memahami serta mengoperasikan sistem.</p>
+          `
+        },
+        {
+          id: 'kti-b-materi-4',
+          folderId: 'kti-b',
+          order: 4,
+          title: 'Materi 4: Perangkat Lunak Pengolah Kata',
+          tags: ['materi', 'dokumen'],
+          tldr: 'Pengolah kata digunakan mulai instalasi dan penyusunan dokumen hingga pencetakan. Format jenis dokumen harus mengikuti struktur dan style yang konsisten.',
+          snippet: 'Siklus penggunaan word processor, pembuatan dan pencetakan dokumen, struktur surat/buku/laporan/jurnal, dan fitur kolaborasi.',
+          html: `
+            <h3>1. Siklus Dasar Penggunaan</h3>
+            <div class="conversion-flow" aria-label="Siklus penggunaan word processor">
+              <span class="flow-node">Identifikasi kebutuhan</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Instalasi &amp; preferensi</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Buat dokumen</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Print Preview</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Cetak &amp; verifikasi</span>
+            </div>
+            <div class="two-col">
+              <div class="sub-card">
+                <h4>Instalasi &amp; persiapan</h4>
+                <ul>
+                  <li>Tentukan kebutuhan fitur, kompatibilitas OS, dan anggaran.</li>
+                  <li>Unduh dan pasang perangkat lunak dari sumber tepercaya.</li>
+                  <li>Atur tema, tata letak, dan preferensi fitur lanjutan.</li>
+                </ul>
+              </div>
+              <div class="sub-card">
+                <h4>Pembuatan dokumen</h4>
+                <ul>
+                  <li>Mulai dari <em>Blank Page</em> atau template.</li>
+                  <li>Atur margin, orientasi, dan ukuran kertas.</li>
+                  <li>Patuhi <em>style guide</em> dan gunakan heading konsisten.</li>
+                </ul>
+              </div>
+            </div>
+            <p><strong>Pencetakan:</strong> gunakan <em>Print Preview</em> untuk memvalidasi layout, lalu pilih orientasi, jenis kertas, dan kualitas cetak. Setelah pencetakan, verifikasi hasil fisik agar tidak ada pemotongan atau salah format.</p>
+
+            <h3>2. Struktur Standar Jenis Dokumen</h3>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Jenis Dokumen</th><th>Komponen Wajib &amp; Urutan</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Surat Resmi</strong></td><td>Kepala surat (pengirim, tanggal, alamat tujuan) → isi formal dan terstruktur → penutup (salam, nama, jabatan).</td></tr>
+                  <tr><td><strong>Buku</strong></td><td>Halaman judul (judul, penulis, penerbit) → isi dengan heading dan format kolom yang nyaman → sampul belakang berisi sinopsis.</td></tr>
+                  <tr><td><strong>Laporan</strong></td><td><em>Executive Summary</em> → judul dan bab konsisten → tabel/grafik/visualisasi → daftar pustaka.</td></tr>
+                  <tr><td><strong>Jurnal Ilmiah</strong></td><td>Judul artikel → abstrak → pendahuluan (latar belakang dan tujuan) → metode → hasil/pembahasan → referensi standar.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>3. Fitur Lanjutan Produktivitas</h3>
+            <ul>
+              <li><strong>Kolaborasi real-time:</strong> Banyak pengguna dapat mengedit dokumen bersamaan.</li>
+              <li><strong><em>Track Changes</em>:</strong> Melacak dan mengelola riwayat modifikasi teks.</li>
+              <li><strong>Spell check:</strong> Koreksi ejaan secara otomatis.</li>
+              <li><strong>Grammar check:</strong> Menyediakan koreksi tata bahasa secara otomatis.</li>
+            </ul>
+            <div class="warn-box"><strong>Penting:</strong> fitur koreksi otomatis membantu, tetapi hasilnya tetap perlu dibaca oleh manusia agar konteks, istilah, dan makna tidak berubah.</div>
+          `
+        },
+        {
+          id: 'kti-b-materi-5',
+          folderId: 'kti-b',
+          order: 5,
+          title: 'Materi 5: Teknik Dasar Spreadsheet untuk Bisnis',
+          tags: ['materi', 'data', 'bisnis'],
+          tldr: 'Spreadsheet mengolah dan menganalisis data, memvisualisasikannya, membuat laporan, mendukung kolaborasi, serta mengintegrasikan data lintas sistem.',
+          snippet: '6 fungsi spreadsheet, analisis pivot dan what-if, visualisasi dashboard, otomatisasi macro, integrasi, serta dampaknya pada keputusan bisnis.',
+          html: `
+            <h3>1. Enam Fungsi Utama Spreadsheet</h3>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>No.</th><th>Fungsi</th><th>Penerapan</th></tr></thead>
+                <tbody>
+                  <tr><td>1</td><td><strong>Pengolahan data</strong></td><td>Input, edit, sorting, filtering, dan pengelompokan data berbasis baris dan kolom.</td></tr>
+                  <tr><td>2</td><td><strong>Analisis data</strong></td><td><em>Pivot Table</em>, <em>Conditional Formatting</em>, dan <em>What-If Analysis</em> untuk menemukan tren/pola.</td></tr>
+                  <tr><td>3</td><td><strong>Visualisasi data</strong></td><td>Bar chart, line chart, pie chart, scatter chart, dan dashboard ringkasan eksekutif.</td></tr>
+                  <tr><td>4</td><td><strong>Pelaporan</strong></td><td>Laporan dinamis dan interaktif yang diperbarui otomatis saat data berubah.</td></tr>
+                  <tr><td>5</td><td><strong>Kolaborasi</strong></td><td>Bekerja simultan dengan tim melalui platform <em>cloud</em>.</td></tr>
+                  <tr><td>6</td><td><strong>Integrasi data</strong></td><td>Impor/ekspor lintas format dan koneksi ke Database, ERP, CRM, atau Web API.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>2. Fitur Lanjutan &amp; Nilai Bisnis</h3>
+            <div class="two-col">
+              <div class="sub-card">
+                <h4>Kapabilitas modern</h4>
+                <ul>
+                  <li>Formula statistik, finansial, dan logika.</li>
+                  <li><em>Data validation</em> untuk menjaga integritas input.</li>
+                  <li>Makro atau skrip untuk mengotomatisasi tugas rutin.</li>
+                  <li><em>What-If Analysis</em> untuk mensimulasikan perubahan parameter.</li>
+                </ul>
+              </div>
+              <div class="sub-card">
+                <h4>Dampak untuk bisnis</h4>
+                <ul>
+                  <li>Keputusan berbasis data dapat dibuat lebih cepat.</li>
+                  <li>Proses manual berkurang serta risiko <em>human error</em> turun.</li>
+                  <li>Akuntansi, budgeting, dan forecast dapat diselaraskan lintas divisi.</li>
+                  <li>Kerja pemasaran, operasi, manajemen, dan keuangan dapat memakai satu sumber data.</li>
+                </ul>
+              </div>
+            </div>
+            <h3>3. Contoh Alur Penggunaan Bisnis</h3>
+            <div class="conversion-flow" aria-label="Alur spreadsheet bisnis">
+              <span class="flow-node">Impor data</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Validasi &amp; bersihkan</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Analisis formula/Pivot</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Dashboard</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Keputusan</span>
+            </div>
+            <div class="analogy-box"><strong>Tujuan akhir:</strong> spreadsheet bukan sekadar tempat menyimpan angka, tetapi alat untuk mengubah data mentah menjadi laporan, pola, simulasi, dan keputusan yang dapat ditindaklanjuti.</div>
+          `
+        },
+
+        // ==================== SISIPAN CATATAN KTI B ====================
+        {
+          id: 'kti-b-os-optimization',
+          folderId: 'kti-b',
+          order: 1,
+          title: 'Sistem Operasi & Optimasi Performa Komputer',
+          tags: ['materi', 'penting', 'sistem-operasi'],
+          tldr: 'OS mengelola hardware, proses, memori, storage, dan keamanan melalui kernel serta antarmuka. Performa meningkat lewat optimasi startup, memory, storage, update, power plan, dan perawatan hardware.',
+          snippet: 'Arsitektur OS, peran Resource Manager dan abstraction layer, manajemen proses/memori, virtual memory, pemeliharaan SSD/HDD, serta keputusan upgrade hardware.',
+          html: `
+            <h3>1. Sistem Operasi sebagai Penghubung Komponen</h3>
+            <p><strong>Sistem Operasi (Operating System/OS)</strong> adalah perangkat lunak sistem inti yang mengelola sumber daya perangkat keras dan menyediakan layanan dasar bagi aplikasi serta pengguna.</p>
+            <div class="conversion-flow" aria-label="Arsitektur sistem operasi">
+              <span class="flow-node">Hardware</span><span class="flow-arrow">↔</span>
+              <span class="flow-node">Kernel / OS</span><span class="flow-arrow">↔</span>
+              <span class="flow-node">Aplikasi</span><span class="flow-arrow">↔</span>
+              <span class="flow-node">Pengguna / Brainware</span>
+            </div>
+            <div class="two-col">
+              <div class="sub-card">
+                <h4>Komponen inti OS</h4>
+                <ul>
+                  <li><strong>Kernel:</strong> mengatur interaksi langsung dengan CPU, memori, dan I/O.</li>
+                  <li><strong>User Interface:</strong> <strong>CLI</strong> untuk terminal/command line dan <strong>GUI</strong> untuk antarmuka visual.</li>
+                  <li><strong>File system:</strong> mengatur penyimpanan dan hierarki data, misalnya NTFS atau ext4.</li>
+                </ul>
+              </div>
+              <div class="sub-card">
+                <h4>Contoh OS populer</h4>
+                <ul>
+                  <li><strong>Desktop:</strong> Windows, Linux, dan macOS.</li>
+                  <li><strong>Mobile:</strong> Android dan iOS.</li>
+                  <li><strong>Linux:</strong> memiliki distro seperti Ubuntu dan Debian.</li>
+                </ul>
+              </div>
+            </div>
+
+            <h3>2. Peran Utama Sistem Operasi</h3>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Peran</th><th>Fungsi yang Dipelajari</th><th>Contoh Dampak</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Resource Manager</strong></td><td>Alokasi CPU, RAM, storage, dan I/O antar proses</td><td>Pembagian sumber daya lebih adil dan efisien</td></tr>
+                  <tr><td><strong>Extended Machine / Abstraction</strong></td><td>Menyembunyikan instruksi hardware rendah melalui API dan UI</td><td>User/aplikasi tidak perlu mengatur register hardware langsung</td></tr>
+                  <tr><td><strong>Process &amp; multitasking</strong></td><td>Eksekusi, scheduling, sinkronisasi, dan penghentian proses</td><td>Beberapa aplikasi dapat aktif secara <em>concurrent</em></td></tr>
+                  <tr><td><strong>Memory management</strong></td><td>Melacak RAM, virtual memory, paging/swap, dan isolasi alamat</td><td>Aplikasi tidak mudah tabrakan alamat memori</td></tr>
+                  <tr><td><strong>Storage &amp; file management</strong></td><td>Operasi baca/tulis, direktori, dan hak akses file</td><td>Data tersusun, dapat dibaca, dan dibatasi sesuai izin</td></tr>
+                  <tr><td><strong>Security &amp; access control</strong></td><td>Autentikasi, permissions, dan isolasi proses</td><td>Akses tidak sah dan konflik antar proses dapat dikurangi</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>3. Optimasi Kinerja Sistem Operasi</h3>
+            <div class="base-grid">
+              <div class="base-card"><strong>Startup &amp; layanan</strong><span>Batasi aplikasi auto-start dan service yang tidak diperlukan</span></div>
+              <div class="base-card"><strong>Memori</strong><span>Tutup aplikasi berat dan pantau memory leak</span></div>
+              <div class="base-card"><strong>Penyimpanan</strong><span>Hapus sampah; gunakan TRIM/defrag dengan tepat</span></div>
+              <div class="base-card"><strong>Update &amp; daya</strong><span>Update OS/driver dan sesuaikan power plan</span></div>
+            </div>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Area Optimasi</th><th>Langkah Konkret</th><th>Catatan Penting</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Startup/background</strong></td><td>Nonaktifkan aplikasi auto-start dan layanan tidak krusial</td><td>Tujuannya mengurangi beban idle saat boot dan penggunaan RAM/CPU</td></tr>
+                  <tr><td><strong>Memori virtual</strong></td><td>Tutup aplikasi RAM tinggi; atur Pagefile Windows atau Swap Linux proporsional</td><td>Swap lebih lambat daripada RAM fisik; tidak menggantikan penambahan RAM</td></tr>
+                  <tr><td><strong>SSD</strong></td><td>Hapus temporary/cache dan jalankan TRIM berkala</td><td>TRIM membantu menjaga kecepatan tulis; jangan defrag SSD</td></tr>
+                  <tr><td><strong>HDD</strong></td><td>Bersihkan file tidak perlu dan defragmentasi bila diperlukan</td><td>Defragmentasi khusus HDD mekanik</td></tr>
+                  <tr><td><strong>Update</strong></td><td>Perbarui OS, chipset, GPU, dan driver jaringan</td><td>Update dapat memperbaiki bug, patch keamanan, dan efisiensi</td></tr>
+                  <tr><td><strong>Power &amp; visual</strong></td><td>Pilih High Performance untuk beban berat; kurangi efek visual berlebih</td><td>Efek visual dapat membebani perangkat berspesifikasi terbatas</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>4. Cara Meningkatkan Performa Komputer</h3>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Pendekatan</th><th>Langkah Konkret</th><th>Dampak Utama</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Optimasi software/OS</strong></td><td>Hapus bloatware, batasi startup, bersihkan cache, update driver, dan scan malware</td><td>Menurunkan beban CPU/RAM latar belakang serta mempercepat respons</td></tr>
+                  <tr><td><strong>Upgrade storage</strong></td><td>Ganti/migrasikan OS dan aplikasi utama dari HDD ke SSD SATA atau NVMe</td><td>Peningkatan boot, buka aplikasi, dan transfer data paling signifikan</td></tr>
+                  <tr><td><strong>Tambah RAM</strong></td><td>Dari 8 GB ke 16 GB atau gunakan konfigurasi Dual-Channel</td><td>Melancarkan multitasking dan mengurangi ketergantungan pada swap</td></tr>
+                  <tr><td><strong>Upgrade komputasi</strong></td><td>Ganti CPU sesuai soket motherboard atau tingkatkan GPU</td><td>Meningkatkan rendering, kompilasi, pemrosesan data, dan grafis 3D</td></tr>
+                  <tr><td><strong>Perawatan fisik</strong></td><td>Bersihkan kipas/heatsink, ganti thermal paste, dan jaga airflow</td><td>Mencegah overheating dan thermal throttling</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="warn-box"><strong>Urutan diagnosa:</strong> identifikasi bottleneck dengan Task Manager/monitoring terlebih dahulu. Optimasi software dan pemeliharaan fisik dilakukan sebelum upgrade agar hasilnya terukur dan biaya tidak membengkak.</div>
+
+            <h3>5. Alur Optimasi yang Tepat</h3>
+            <div class="conversion-flow" aria-label="Alur optimasi performa">
+              <span class="flow-node">Pantau beban</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Cari bottleneck</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Optimasi OS/software</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Rawat hardware</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Upgrade jika perlu</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Tes ulang</span>
+            </div>
+          `
+        },
+
+        // ==================== 9. FISIKA DASAR (Pak Ario) ====================
         {
           id: 'fis-gerak-lurus',
           folderId: 'fisika',
