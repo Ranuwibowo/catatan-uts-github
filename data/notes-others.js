@@ -959,64 +959,274 @@ PRINT Q(1,2)   'Hasil: 3 (baris 1, kolom 2)</div>
 
         // ==================== 9. FISIKA DASAR (Pak Ario) ====================
         {
-          id: 'fis-gerak-lurus',
+          id: 'fis-besaran-satuan',
           folderId: 'fisika',
           order: 1,
-          title: 'M6: Gerak Lurus (GLB, GLBB & Gerak Jatuh Bebas)',
-          tags: ['materi', 'rumus'],
-          tldr: 'Jarak = panjang lintasan total (skalar); Perpindahan = jarak terpendek awal-ke-akhir (vektor). GLB kecepatannya tetap; GLBB percepatannya tetap.',
-          snippet: 'Beda jarak vs perpindahan (contoh segitiga 3m-4m-5m), kecepatan rata-rata vs sesaat, GLB, GLBB, dan GJB.',
+          title: 'Bab 1: Besaran, Satuan SI & Analisis Dimensi',
+          tags: ['materi', 'rumus', 'fisika'],
+          tldr: 'Besaran fisika harus memiliki nilai dan satuan. Gunakan satuan SI serta analisis dimensi untuk menurunkan satuan besaran turunan dan memeriksa konsistensi rumus.',
+          snippet: 'Besaran dan satuan, 7 besaran pokok SI, besaran turunan, dimensi penting, faktor pengali, dan cara menguji persamaan.',
           html: `
-            <h3>1. Jarak vs Perpindahan (Contoh Slide M6)</h3>
-            <ul>
-              <li><strong>Jarak:</strong> Panjang seluruh lintasan yang ditempuh (mis. A→B = 3 m lalu B→C = 4 m → jarak = <strong>7 m</strong>).</li>
-              <li><strong>Perpindahan:</strong> Garis lurus terdekat dari titik awal A ke titik akhir C (dengan Pythagoras <code>√(3²+4²) = 5 m</code>).</li>
-              <li><strong>Kecepatan vs Kelajuan:</strong> Kecepatan = Perpindahan / waktu; Kelajuan = Jarak / waktu. Versi <em>sesaat</em> dihitung saat selang waktu <code>Δt → 0</code> (bentuk diferensial).</li>
-            </ul>
-            <h3>2. GLB, GLBB &amp; Gerak Jatuh Bebas (GJB)</h3>
+            <h3>1. Besaran Fisika dan Satuan</h3>
+            <p><strong>Besaran</strong> adalah sesuatu yang dapat diukur. Besaran fisika bermakna jika ditulis dengan <strong>nilai dan satuan</strong>, misalnya panjang jalan <code>10 km</code>. Mengukur berarti membandingkan besaran dengan satuan sejenis yang disepakati.</p>
+            <div class="conversion-flow" aria-label="Komponen nilai pengukuran">
+              <span class="flow-node">Besaran</span><span class="flow-arrow">→</span>
+              <span class="flow-node">Nilai / angka</span><span class="flow-arrow">+</span>
+              <span class="flow-node">Satuan</span>
+            </div>
+            <p>Sistem yang umum dijumpai adalah MKS (meter-kilogram-sekon), CGS (sentimeter-gram-sekon), dan sistem British. Sistem Internasional (SI) menjadi standar yang digunakan luas.</p>
+
+            <h3>2. Tujuh Besaran Pokok SI</h3>
             <div class="note-table-wrap">
               <table>
-                <thead><tr><th>Jenis Gerak</th><th>Ciri Utama</th><th>Rumus Inti</th></tr></thead>
+                <thead><tr><th>Besaran Pokok</th><th>Satuan SI</th><th>Simbol</th><th>Dimensi</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>GLB</strong></td><td>Kecepatan tetap (<code>a = 0</code>)</td><td><code>s = v · t</code></td></tr>
-                  <tr><td><strong>GLBB</strong></td><td>Percepatan <code>a</code> tetap</td><td><code>v = v₀ + a·t</code> · <code>s = v₀·t + ½ a·t²</code> · <code>v² = v₀² + 2·a·s</code></td></tr>
-                  <tr><td><strong>GJB</strong></td><td>GLBB vertikal ke bawah tanpa kecepatan awal (<code>v₀ = 0</code>, <code>a = g</code>)</td><td><code>v = g·t</code> · <code>h = ½ g·t²</code> · <code>v = √(2·g·h)</code></td></tr>
+                  <tr><td>Panjang</td><td>meter</td><td><code>m</code></td><td><code>L</code></td></tr>
+                  <tr><td>Massa</td><td>kilogram</td><td><code>kg</code></td><td><code>M</code></td></tr>
+                  <tr><td>Waktu</td><td>sekon</td><td><code>s</code></td><td><code>T</code></td></tr>
+                  <tr><td>Arus listrik</td><td>ampere</td><td><code>A</code></td><td><code>I</code></td></tr>
+                  <tr><td>Suhu termodinamik</td><td>kelvin</td><td><code>K</code></td><td><code>Θ</code></td></tr>
+                  <tr><td>Jumlah zat</td><td>mol</td><td><code>mol</code></td><td><code>N</code></td></tr>
+                  <tr><td>Intensitas cahaya</td><td>kandela</td><td><code>cd</code></td><td><code>J</code></td></tr>
                 </tbody>
               </table>
             </div>
+            <h3>Faktor Pengali SI yang Sering Dipakai</h3>
+            <div class="pill-row">
+              <span class="pill-item"><code>G</code> giga = 10<sup>9</sup></span>
+              <span class="pill-item"><code>M</code> mega = 10<sup>6</sup></span>
+              <span class="pill-item"><code>k</code> kilo = 10<sup>3</sup></span>
+              <span class="pill-item"><code>c</code> centi = 10<sup>−2</sup></span>
+              <span class="pill-item"><code>m</code> milli = 10<sup>−3</sup></span>
+              <span class="pill-item"><code>μ</code> mikro = 10<sup>−6</sup></span>
+            </div>
+
+            <h3>3. Dimensi Besaran Turunan yang Penting</h3>
+            <p><strong>Dimensi</strong> menunjukkan bagaimana suatu besaran tersusun dari besaran pokok. Analisis dimensi membantu menurunkan satuan dan memeriksa konsistensi persamaan.</p>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Kecepatan</strong><code>[v] = LT<sup>−1</sup></code><span>jarak ÷ waktu</span></div>
+              <div class="formula-highlight"><strong>Percepatan</strong><code>[a] = LT<sup>−2</sup></code><span>perubahan kecepatan ÷ waktu</span></div>
+              <div class="formula-highlight"><strong>Gaya</strong><code>[F] = MLT<sup>−2</sup></code><span>massa × percepatan</span></div>
+              <div class="formula-highlight"><strong>Tekanan</strong><code>[p] = ML<sup>−1</sup>T<sup>−2</sup></code><span>gaya ÷ luas</span></div>
+              <div class="formula-highlight"><strong>Usaha / Energi</strong><code>[W] = ML<sup>2</sup>T<sup>−2</sup></code><span>gaya × perpindahan</span></div>
+              <div class="formula-highlight"><strong>Daya</strong><code>[P] = ML<sup>2</sup>T<sup>−3</sup></code><span>usaha ÷ waktu</span></div>
+            </div>
+            <div class="warn-box"><strong>Rumus utama:</strong> <code>F = m·a</code>, <code>tekanan = F/A</code>, <code>W = F·s</code>, dan <code>daya = W/t</code>. Contoh dimensi gaya: <code>[F] = M × (LT<sup>−2</sup>) = MLT<sup>−2</sup></code>.</div>
+
+            <h3>4. Cek Rumus dengan Analisis Dimensi</h3>
+            <ul>
+              <li>Dimensi ruas kiri harus sama dengan dimensi ruas kanan.</li>
+              <li>Setiap suku yang dijumlahkan atau dikurangkan harus memiliki dimensi sama.</li>
+              <li>Dimensi yang cocok berarti rumus konsisten secara dimensi, tetapi belum membuktikan rumus itu pasti benar.</li>
+            </ul>
+            <div class="formula-highlight"><strong>Energi kinetik dan potensial</strong><code>[E<sub>k</sub>] = [½mv²] = M(LT<sup>−1</sup>)² = ML²T<sup>−2</sup></code><code>[E<sub>p</sub>] = [mgh] = M(LT<sup>−2</sup>)L = ML²T<sup>−2</sup></code><span>Keduanya memiliki dimensi energi yang sama.</span></div>
+          `
+        },
+        {
+          id: 'fis-vektor',
+          folderId: 'fisika',
+          order: 2,
+          title: 'Bab 2: Vektor, Resultan & Operasi Vektor',
+          tags: ['materi', 'rumus', 'fisika'],
+          tldr: 'Skalar hanya punya besar; vektor punya besar dan arah. Uraikan vektor ke komponen x-y untuk mencari resultan, lalu gunakan dot atau cross product sesuai jenis hasil yang diminta.',
+          snippet: 'Skalar vs vektor, komponen Ax/Ay, penjumlahan dan pengurangan, resultan, dot product, cross product, dan aturan tangan kanan.',
+          html: `
+            <h3>1. Skalar dan Vektor</h3>
+            <div class="two-col">
+              <div class="sub-card"><h4>Skalar</h4><p>Hanya memiliki besar (angka dan satuan), tanpa arah.</p><p>Contoh: waktu, suhu, volume, kelajuan, energi.</p></div>
+              <div class="sub-card"><h4>Vektor</h4><p>Memiliki besar <strong>dan arah</strong>, biasanya digambar sebagai anak panah.</p><p>Contoh: perpindahan, kecepatan, percepatan, gaya.</p></div>
+            </div>
+            <p>Panjang anak panah menunjukkan besar vektor, ujung panah menunjukkan arah. Dua vektor sama jika besar dan arahnya sama.</p>
+
+            <h3>2. Komponen Vektor pada Sumbu x-y</h3>
+            <p>Jika vektor <code>A</code> membentuk sudut <code>θ</code> dari sumbu-x positif, bayangkan vektor tersebut sebagai diagonal segitiga siku-siku:</p>
+            <div class="physics-visual">
+              <svg class="physics-vector-svg" viewBox="0 0 360 220" role="img" aria-label="Diagram vektor A diuraikan menjadi komponen Ax dan Ay">
+                <defs><marker id="vectorArrowA" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="var(--brand)"/></marker></defs>
+                <line x1="48" y1="180" x2="320" y2="180" stroke="var(--border-strong)" stroke-width="2"/>
+                <line x1="48" y1="180" x2="48" y2="26" stroke="var(--border-strong)" stroke-width="2"/>
+                <line x1="48" y1="180" x2="258" y2="62" stroke="var(--brand)" stroke-width="4" marker-end="url(#vectorArrowA)"/>
+                <line x1="48" y1="180" x2="258" y2="180" stroke="var(--text-muted)" stroke-width="2" stroke-dasharray="6 5"/>
+                <line x1="258" y1="180" x2="258" y2="62" stroke="var(--text-muted)" stroke-width="2" stroke-dasharray="6 5"/>
+                <path d="M90 180 A42 42 0 0 0 84 159" fill="none" stroke="var(--warn-text)" stroke-width="2"/>
+                <text x="270" y="58" fill="var(--brand)" font-size="16" font-weight="700">A</text>
+                <text x="140" y="202" fill="var(--text)" font-size="14">Aₓ</text>
+                <text x="267" y="126" fill="var(--text)" font-size="14">Aᵧ</text>
+                <text x="91" y="170" fill="var(--warn-text)" font-size="14">θ</text>
+                <text x="326" y="185" fill="var(--text-muted)" font-size="14">x</text>
+                <text x="42" y="20" fill="var(--text-muted)" font-size="14">y</text>
+              </svg>
+              <p>Bayangan pada sumbu-x adalah <code>Aₓ</code>; bayangan pada sumbu-y adalah <code>Aᵧ</code>.</p>
+            </div>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Komponen mendatar</strong><code>Aₓ = A cos θ</code></div>
+              <div class="formula-highlight"><strong>Komponen tegak</strong><code>Aᵧ = A sin θ</code></div>
+              <div class="formula-highlight"><strong>Besar vektor</strong><code>A = √(Aₓ² + Aᵧ²)</code></div>
+              <div class="formula-highlight"><strong>Arah vektor</strong><code>θ = tan<sup>−1</sup>(Aᵧ/Aₓ)</code><span>Perhatikan tanda Ax dan Ay untuk kuadrannya.</span></div>
+            </div>
+
+            <h3>3. Penjumlahan dan Pengurangan</h3>
+            <p>Vektor dapat dijumlahkan dengan metode jajaran genjang, segitiga, poligon, atau uraian komponen. Untuk perhitungan, jumlahkan komponen pada sumbu yang sama.</p>
+            <div class="formula-highlight"><strong>Resultan beberapa vektor</strong><code>Rₓ = ΣAₓ &nbsp; | &nbsp; Rᵧ = ΣAᵧ</code><code>|R| = √(Rₓ² + Rᵧ²)</code><code>θ = tan<sup>−1</sup>(Rᵧ/Rₓ)</code><span>Tentukan kuadran arah dari tanda komponen resultannya.</span></div>
+            <p>Pengurangan menjadi penjumlahan vektor lawan: <code>A − B = A + (−B)</code>. Vektor <code>−B</code> besarnya sama dengan <code>B</code>, tetapi arahnya berlawanan.</p>
+
+            <h3>4. Dot Product dan Cross Product</h3>
+            <div class="note-table-wrap">
+              <table>
+                <thead><tr><th>Operasi</th><th>Rumus Besar</th><th>Hasil</th><th>Kasus Khusus</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Dot product</strong> <code>A·B</code></td><td><code>|A||B| cos θ</code></td><td>Skalar</td><td>Tegak lurus → 0</td></tr>
+                  <tr><td><strong>Cross product</strong> <code>A×B</code></td><td><code>|A||B| sin θ</code></td><td>Vektor; arah tangan kanan</td><td>Sejajar → 0</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Dot product dalam 3D</strong><code>A·B = AₓBₓ + AᵧBᵧ + A<sub>z</sub>B<sub>z</sub></code><span>A·B = B·A.</span></div>
+              <div class="formula-highlight"><strong>Cross product</strong><code>|A×B| = |A||B| sin θ</code><span>A×B = −(B×A); hasilnya vektor.</span></div>
+            </div>
+            <div class="warn-box"><strong>Jangan tertukar:</strong> dot product memakai cosinus dan hasilnya skalar; cross product memakai sinus dan hasilnya vektor.</div>
+          `
+        },
+        {
+          id: 'fis-gerak-lurus',
+          folderId: 'fisika',
+          order: 3,
+          title: 'M3 & M6: Gerak Lurus, GLB, GLBB & Jatuh Bebas',
+          tags: ['materi', 'rumus'],
+          tldr: 'Bedakan jarak dan perpindahan; GLB memiliki kecepatan tetap, GLBB percepatan tetap, sedangkan jatuh bebas adalah GLBB dengan kecepatan awal nol dan percepatan gravitasi.',
+          snippet: 'Jarak/perpindahan, kelajuan/kecepatan, percepatan, rumus GLB dan GLBB, serta jatuh bebas dengan langkah penyelesaian dan contoh angka.',
+          html: `
+            <h3>1. Jarak, Perpindahan, Kelajuan &amp; Kecepatan</h3>
+            <ul>
+              <li><strong>Jarak</strong> adalah seluruh panjang lintasan; <strong>perpindahan</strong> adalah perubahan posisi dari awal ke akhir beserta arah.</li>
+              <li><strong>Kelajuan rata-rata</strong> = jarak total ÷ waktu total. <strong>Kecepatan rata-rata</strong> = perpindahan ÷ selang waktu.</li>
+              <li>Kecepatan sesaat adalah limit perubahan posisi saat waktu mendekati nol: <code>v = dr/dt</code>; percepatan sesaat: <code>a = dv/dt</code>.</li>
+            </ul>
+            <div class="physics-visual">
+              <svg class="physics-vector-svg" viewBox="0 0 360 120" role="img" aria-label="Lintasan 3 meter lalu 4 meter; perpindahan langsung 5 meter">
+                <line x1="50" y1="84" x2="260" y2="84" stroke="var(--brand)" stroke-width="4"/>
+                <line x1="260" y1="84" x2="260" y2="34" stroke="var(--brand)" stroke-width="4"/>
+                <line x1="50" y1="84" x2="260" y2="34" stroke="var(--warn-text)" stroke-width="3" stroke-dasharray="7 5"/>
+                <circle cx="50" cy="84" r="5" fill="var(--text)"/><circle cx="260" cy="84" r="5" fill="var(--text)"/><circle cx="260" cy="34" r="5" fill="var(--text)"/>
+                <text x="140" y="105" fill="var(--text)" font-size="14">3 m</text>
+                <text x="270" y="64" fill="var(--text)" font-size="14">4 m</text>
+                <text x="132" y="45" fill="var(--warn-text)" font-size="14">perpindahan 5 m</text>
+                <text x="38" y="104" fill="var(--text-muted)" font-size="13">A</text><text x="265" y="103" fill="var(--text-muted)" font-size="13">B</text><text x="265" y="28" fill="var(--text-muted)" font-size="13">C</text>
+              </svg>
+              <p>Jarak A→B→C = 3 + 4 = 7 m; perpindahan A→C = √(3² + 4²) = 5 m.</p>
+            </div>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Kecepatan rata-rata</strong><code>v̄ = Δr / Δt</code></div>
+              <div class="formula-highlight"><strong>Kelajuan rata-rata</strong><code>kelajuan = jarak total / Δt</code></div>
+              <div class="formula-highlight"><strong>Percepatan rata-rata</strong><code>ā = Δv / Δt</code></div>
+              <div class="formula-highlight"><strong>Bentuk sesaat</strong><code>v = dr/dt &nbsp; | &nbsp; a = dv/dt</code></div>
+            </div>
+            <h3>2. Gerak Lurus Beraturan (GLB)</h3>
+            <p>GLB adalah gerak lurus dengan kecepatan tetap dan percepatan nol.</p>
+            <div class="formula-highlight"><strong>Rumus utama GLB</strong><code>s = v·t</code><span>Gunakan untuk mencari jarak/perpindahan s, kecepatan v, atau waktu t.</span></div>
+
+            <h3>3. Gerak Lurus Berubah Beraturan (GLBB)</h3>
+            <p>GLBB memiliki percepatan konstan. Tetapkan arah positif terlebih dahulu; tanda <code>a</code> mengikuti arah percepatan terhadap arah positif itu.</p>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Kecepatan akhir</strong><code>v = v₀ + a·t</code></div>
+              <div class="formula-highlight"><strong>Perpindahan</strong><code>s = v₀·t + ½a·t²</code></div>
+              <div class="formula-highlight"><strong>Tanpa waktu</strong><code>v² = v₀² + 2a·s</code></div>
+              <div class="formula-highlight"><strong>Kecepatan rata-rata (a konstan)</strong><code>v̄ = (v₀ + v)/2</code><span>Sehingga s = v̄·t.</span></div>
+            </div>
+            <div class="analogy-box"><strong>Mempercepat vs memperlambat:</strong> jika benda bergerak ke arah positif, percepatan searah gerak bernilai positif dan laju bertambah; percepatan berlawanan arah gerak bernilai negatif dan laju berkurang.</div>
+
+            <h3>4. Gerak Jatuh Bebas (GJB)</h3>
+            <p>Jatuh bebas adalah GLBB vertikal tanpa kecepatan awal (<code>v₀ = 0</code>). Abaikan hambatan udara dan ambil <code>g ≈ 9,8 m/s²</code> atau <code>10 m/s²</code> sesuai instruksi soal.</p>
+            <div class="physics-visual">
+              <svg class="physics-vector-svg" viewBox="0 0 360 150" role="img" aria-label="Benda jatuh dari ketinggian h menuju permukaan tanah dengan percepatan gravitasi ke bawah">
+                <line x1="45" y1="128" x2="315" y2="128" stroke="var(--border-strong)" stroke-width="3"/>
+                <line x1="125" y1="30" x2="125" y2="106" stroke="var(--brand)" stroke-width="3"/>
+                <path d="M118 96 L125 111 L132 96" fill="var(--brand)"/>
+                <circle cx="125" cy="34" r="11" fill="var(--brand)"/>
+                <text x="146" y="75" fill="var(--text)" font-size="16">g ↓</text>
+                <text x="146" y="48" fill="var(--text-muted)" font-size="14">v₀ = 0</text>
+                <text x="135" y="122" fill="var(--text-muted)" font-size="14">tanah</text>
+                <text x="65" y="80" fill="var(--text)" font-size="14">h</text>
+              </svg>
+            </div>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Kecepatan setelah t</strong><code>v = g·t</code></div>
+              <div class="formula-highlight"><strong>Jarak jatuh</strong><code>h = ½g·t²</code></div>
+              <div class="formula-highlight"><strong>Kecepatan dari ketinggian</strong><code>v² = 2g·h</code></div>
+              <div class="formula-highlight"><strong>Waktu jatuh dari tinggi h</strong><code>t = √(2h/g)</code></div>
+            </div>
+            <p><strong>Contoh slide:</strong> benda dijatuhkan dari ketinggian 20 m dengan <code>g = 10 m/s²</code>. Waktu jatuhnya <code>t = √(2×20/10) = 2 s</code>; jarak yang sudah ditempuh setelah 2 s adalah <code>h = ½×10×2² = 20 m</code>.</p>
+            <div class="warn-box"><strong>Perhatikan acuan ketinggian:</strong> jarak yang sudah ditempuh benda bukan selalu ketinggian benda dari tanah. Jika gedung tingginya 100 m dan benda sudah turun 20 m, sisa ketinggian dari tanah adalah 80 m.</div>
           `
         },
         {
           id: 'fis-bidang-datar',
           folderId: 'fisika',
-          order: 2,
-          title: 'M8: Gerak Bidang Datar (Parabola, Melingkar & Roda)',
+          order: 4,
+          title: 'M8: Gerak Parabola, Gerak Melingkar & Hubungan Roda',
           tags: ['materi', 'rumus'],
-          tldr: 'Gerak Parabola adalah gabungan GLB (sumbu x) dan GLBB (sumbu y). Pada hubungan roda: Sepusat → ω sama; Bersinggungan/Setali → v sama.',
-          snippet: 'Konsep Gerak Parabola (GLB+GLBB), GMB vs GMBB, dan aturan cepat hubungan roda sepusat, bersinggungan, dan setali.',
+          tldr: 'Gerak parabola memadukan GLB horizontal dan GLBB vertikal. Gerak melingkar memakai periode/frekuensi, kecepatan sudut dan percepatan sentripetal; hubungan roda bergantung apakah seporos, bersinggungan, atau setali.',
+          snippet: 'Komponen kecepatan dan lintasan parabola, waktu puncak/jangkauan/tinggi maksimum, GMB-GMBB, percepatan sentripetal, serta aturan hubungan roda.',
           html: `
             <h3>1. Gerak Parabola / Peluru</h3>
-            <p>Merupakan perpaduan dua gerak sekaligus:</p>
+            <p>Gerak parabola menggabungkan <strong>GLB pada sumbu mendatar</strong> dan <strong>GLBB pada sumbu tegak</strong>. Hambatan udara diabaikan dan gravitasi <code>g</code> dianggap tetap.</p>
+            <div class="physics-visual">
+              <svg class="physics-vector-svg" viewBox="0 0 360 200" role="img" aria-label="Lintasan parabola dengan gerak horizontal GLB dan vertikal GLBB">
+                <line x1="35" y1="170" x2="335" y2="170" stroke="var(--border-strong)" stroke-width="2"/>
+                <line x1="35" y1="170" x2="35" y2="22" stroke="var(--border-strong)" stroke-width="2"/>
+                <path d="M48 158 Q175 4 315 158" fill="none" stroke="var(--brand)" stroke-width="4"/>
+                <circle cx="48" cy="158" r="5" fill="var(--brand)"/><circle cx="181" cy="65" r="5" fill="var(--warn-text)"/><circle cx="315" cy="158" r="5" fill="var(--brand)"/>
+                <line x1="181" y1="65" x2="181" y2="170" stroke="var(--text-muted)" stroke-width="2" stroke-dasharray="5 5"/>
+                <text x="190" y="62" fill="var(--warn-text)" font-size="13">puncak: vᵧ = 0</text>
+                <text x="99" y="188" fill="var(--text-muted)" font-size="13">GLB: vₓ tetap</text>
+                <text x="42" y="24" fill="var(--text-muted)" font-size="14">y</text><text x="338" y="175" fill="var(--text-muted)" font-size="14">x</text>
+              </svg>
+              <p>Di puncak hanya komponen kecepatan vertikal yang nol; komponen horizontal tetap ada.</p>
+            </div>
             <ul>
-              <li><strong>Sumbu mendatar (X):</strong> Berlaku <strong>GLB</strong> dengan kecepatan awal <code>v₀ₓ = v₀ cos θ</code> (tetap sepanjang gerak).</li>
-              <li><strong>Sumbu tegak (Y):</strong> Berlaku <strong>GLBB</strong> dipengaruhi gravitasi <code>g</code>, kecepatan awal <code>v₀ᵧ = v₀ sin θ</code>. Di titik tertinggi, <code>vᵧ = 0</code>.</li>
+              <li><strong>Komponen awal:</strong> <code>v₀ₓ = v₀ cos α</code> dan <code>v₀ᵧ = v₀ sin α</code>.</li>
+              <li><strong>Kecepatan:</strong> <code>vₓ = v₀ cos α</code> (tetap), <code>vᵧ = v₀ sin α − g·t</code>.</li>
+              <li><strong>Posisi:</strong> <code>x = v₀ cos α·t</code> dan <code>y = v₀ sin α·t − ½g·t²</code>.</li>
             </ul>
-            <h3>2. Gerak Melingkar (GMB vs GMBB)</h3>
-            <ul>
-              <li><strong>GMB (Beraturan):</strong> Kecepatan sudut <code>ω</code> tetap (<code>α = 0</code>), memiliki percepatan sentripetal <code>aₛ = v² / R = ω² · R</code>.</li>
-              <li><strong>GMBB (Berubah Beraturan):</strong> Percepatan sudut <code>α</code> tetap, analogi langsung rumus GLBB (<code>ω = ω₀ + α·t</code>).</li>
-            </ul>
-            <h3>3. Aturan Cepat Hubungan Roda-Roda (Sering Keluar Quiz!)</h3>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Waktu mencapai puncak</strong><code>t<sub>p</sub> = v₀ sin α / g</code></div>
+              <div class="formula-highlight"><strong>Tinggi maksimum</strong><code>y<sub>maks</sub> = v₀² sin² α / (2g)</code></div>
+              <div class="formula-highlight"><strong>Waktu total (kembali ke ketinggian awal)</strong><code>t<sub>udara</sub> = 2v₀ sin α / g</code></div>
+              <div class="formula-highlight"><strong>Jangkauan (kembali ke ketinggian awal)</strong><code>x<sub>maks</sub> = v₀² sin(2α) / g</code></div>
+            </div>
+            <div class="warn-box"><strong>Lintasan asimetris:</strong> jika benda mendarat pada ketinggian berbeda dari titik luncur, gunakan <code>x = v₀ₓt</code> dan <code>y = v₀ᵧt − ½gt²</code> dengan posisi akhir yang diketahui. Rumus waktu total dan jangkauan di atas berlaku untuk ketinggian awal dan akhir yang sama.</div>
+
+            <h3>2. Gerak Melingkar: Periode, Frekuensi &amp; GMB</h3>
+            <p>Periode <code>T</code> adalah waktu untuk satu putaran, frekuensi <code>f</code> adalah banyak putaran per sekon. Jika dalam waktu <code>t</code> terjadi <code>n</code> putaran:</p>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Periode dan frekuensi</strong><code>T = t/n &nbsp; | &nbsp; f = n/t = 1/T</code><span>Satuan f adalah hertz (Hz).</span></div>
+              <div class="formula-highlight"><strong>Kecepatan sudut</strong><code>ω = 2πf = 2π/T</code><span>Satuan rad/s.</span></div>
+              <div class="formula-highlight"><strong>Kecepatan linear</strong><code>v = ωR = 2πR/T</code></div>
+              <div class="formula-highlight"><strong>Sentripetal</strong><code>aₛ = v²/R = ω²R</code><code>Fₛ = m·aₛ</code></div>
+            </div>
+            <p>Pada <strong>GMB</strong>, besar kecepatan linear dan kecepatan sudut tetap, tetapi arah kecepatan berubah. Percepatan tangensial <code>aₜ = 0</code>; percepatan total berupa percepatan sentripetal menuju pusat.</p>
+
+            <h3>3. Gerak Melingkar Berubah Beraturan (GMBB)</h3>
+            <p>GMBB memiliki percepatan sudut tetap <code>α</code>. Rumusnya serupa GLBB, tetapi memakai besaran sudut:</p>
+            <div class="formula-grid">
+              <div class="formula-highlight"><strong>Kecepatan sudut akhir</strong><code>ω = ω₀ + αt</code></div>
+              <div class="formula-highlight"><strong>Perpindahan sudut</strong><code>Δθ = ω₀t + ½αt²</code></div>
+              <div class="formula-highlight"><strong>Tanpa waktu</strong><code>ω² = ω₀² + 2αΔθ</code></div>
+              <div class="formula-highlight"><strong>Percepatan tangensial</strong><code>aₜ = αR</code><span><code>a<sub>total</sub> = √(aₛ² + aₜ²)</code></span></div>
+            </div>
+
+            <h3>4. Hubungan Roda-Roda</h3>
             <div class="note-table-wrap">
               <table>
-                <thead><tr><th>Hubungan Roda</th><th>Besaran yang Sama</th><th>Rumus</th></tr></thead>
+                <thead><tr><th>Hubungan</th><th>Besaran Sama</th><th>Arah Putar</th><th>Rumus Kunci</th></tr></thead>
                 <tbody>
-                  <tr><td><strong>Sepusat (satu poros)</strong></td><td>Kecepatan sudut sama</td><td><code>ω₁ = ω₂</code> → <code>v₁/R₁ = v₂/R₂</code></td></tr>
-                  <tr><td><strong>Bersinggungan (gigi)</strong></td><td>Kecepatan linear sama</td><td><code>v₁ = v₂</code> → <code>ω₁·R₁ = ω₂·R₂</code></td></tr>
-                  <tr><td><strong>Dihubungkan tali/rantai</strong></td><td>Kecepatan linear sama</td><td><code>v₁ = v₂</code> → <code>ω₁·R₁ = ω₂·R₂</code></td></tr>
+                  <tr><td><strong>Sepusat / satu poros</strong></td><td>Kecepatan sudut</td><td>Sama</td><td><code>ω₁ = ω₂</code>; kelajuan linear dapat berbeda jika radius berbeda.</td></tr>
+                  <tr><td><strong>Bersinggungan</strong></td><td>Kecepatan linear pada titik kontak</td><td>Berlawanan</td><td><code>v₁ = v₂</code>, sehingga <code>ω₁R₁ = ω₂R₂</code>.</td></tr>
+                  <tr><td><strong>Dihubungkan tali/rantai</strong></td><td>Kecepatan linear pada keliling</td><td>Sama jika tali tidak silang</td><td><code>v₁ = v₂</code>, sehingga <code>ω₁R₁ = ω₂R₂</code>.</td></tr>
                 </tbody>
               </table>
             </div>
+            <div class="analogy-box"><strong>Contoh rangkaian:</strong> roda A dan B sepusat berarti <code>ωA = ωB</code>. Jika roda B bersinggungan dengan C, <code>vB = vC</code>. Hubungkan dengan <code>v = ωR</code> untuk mencari besaran roda yang belum diketahui.</div>
           `
         }
 );
