@@ -73,49 +73,74 @@ window.UTS_NOTES.push(
     id: 'isbd-bab-3',
     folderId: 'isbd',
     order: 3,
-    title: 'Bab III: Manusia sebagai Makhluk Individu dan Sosial',
-    tags: ['materi', 'interaksi-sosial', 'bab-3'],
-    tldr: 'Manusia memiliki keunikan pribadi sekaligus bergantung pada interaksi, norma, kerja sama, status, dan peran dalam kehidupan bersama.',
-    snippet: 'Individu dan sosial, interaksi, faktor dan bentuk interaksi, asimilasi-akulturasi, konflik, status, peran, dan jarak sosial.',
+    title: 'Bab III: Manusia sebagai Makhluk Individu, Sosial, dan Multidimensional',
+    tags: ['materi', 'interaksi-sosial', 'multidimensional', 'bab-3'],
+    tldr: 'Manusia unik sebagai individu, membutuhkan orang lain sebagai makhluk sosial, dan hidup dalam dimensi fisik, psikologis, moral, sosial, budaya, ekonomi, serta spiritual.',
+    snippet: 'Individu, sosial, multidimensional, faktor perkembangan, interaksi, bentuk hubungan, konflik, status, peran, ruang pribadi, dan dilema sosial.',
     html: `
       <p><strong>Sumber:</strong> Bahan Ajar Ilmu Sosial dan Budaya Dasar (ISBD) 2025, Sri Mulianingsih, Universitas Gunadarma.</p>
       <h3>1. Dimensi Individu dan Sosial</h3>
       <p>Sebagai individu, manusia memiliki potensi, kepribadian, pengalaman, emosi, kesadaran, dan seksualitas yang unik; ia dapat berkembang, mengelola diri, mengambil keputusan, serta bertanggung jawab. Sebagai makhluk sosial, manusia membutuhkan orang lain untuk hidup dan berkembang, belajar bahasa serta norma, bekerja sama, dan mencapai tujuan bersama.</p>
       <p>Peran individu mencakup menjaga martabat, mengembangkan potensi, dan memenuhi kebutuhan. Peran sosial mencakup membangun hubungan, bekerja sama, saling membantu, dan menjalankan norma. Keduanya perlu seimbang.</p>
-      <h3>2. Interaksi Sosial</h3>
+      <h3>2. Makhluk Sosial dan Dampak Kurangnya Interaksi</h3>
+      <p>Manusia disebut <em>zoon politicon</em> (makhluk sosial) oleh Aristoteles. Ia membutuhkan orang lain untuk interaksi, komunikasi, sosialisasi, dan pemenuhan kebutuhan. Faktor pendorongnya antara lain kebutuhan hidup, rasa ingin tahu, kebutuhan komunikasi, rasa aman, dan keinginan bekerja sama.</p>
+      <p>Kehidupan sosial mempererat hubungan, membangun persaudaraan, menciptakan kedamaian, menumbuhkan kepedulian, dan mempermudah pekerjaan melalui kerja sama. Kurang interaksi dapat membuat hubungan renggang, kerja sama sulit, kepedulian berkurang, pertukaran informasi terbatas, serta pemahaman terhadap pendapat dan perasaan orang lain menjadi lemah.</p>
+      <h3>3. Manusia sebagai Makhluk Multidimensional</h3>
+      <p>Presentasi Kelompok 2 menjelaskan lima dimensi utama manusia:</p>
+      <ul>
+        <li><strong>Jasmani:</strong> kesehatan dan kemampuan fisik.</li>
+        <li><strong>Intelektual:</strong> berpikir kritis, belajar, dan mengambil keputusan.</li>
+        <li><strong>Emosional:</strong> mengenali dan mengelola emosi serta kesehatan mental.</li>
+        <li><strong>Moral:</strong> membedakan baik-buruk dan bertanggung jawab atas tindakan.</li>
+        <li><strong>Spiritual:</strong> hubungan dengan Tuhan dan pencarian makna hidup.</li>
+      </ul>
+      <p>Dimensi tambahan meliputi individu, sosial, budaya, dan ekonomi. Keseluruhan dimensi saling memengaruhi. Misalnya, konflik sosial dapat menyebabkan kelelahan fisik, sulit berkonsentrasi, emosi sedih atau marah, tetapi tetap menuntut sikap moral menghargai orang lain serta spiritual yang sabar dan bersyukur.</p>
+      <p>Perkembangan individu dipengaruhi keturunan, lingkungan, pendidikan, budaya, dan pengalaman. Kehidupan manusia juga dipengaruhi keluarga, masyarakat, ekonomi, dan perkembangan teknologi. Contohnya meliputi hobi berbeda, pendapat pribadi dalam diskusi, cita-cita sendiri, serta pengembangan bakat.</p>
+      <h3>4. Interaksi Sosial</h3>
       <p>Interaksi sosial adalah hubungan timbal balik antara individu dengan individu, individu dengan kelompok, atau kelompok dengan kelompok. Interaksi dapat berlangsung langsung (tatap muka) atau melalui perantara. Syarat utamanya ialah:</p>
       <ul>
         <li><strong>Kontak sosial:</strong> hubungan awal yang dapat langsung/tidak langsung, primer/sekunder, serta positif/negatif.</li>
         <li><strong>Komunikasi:</strong> penyampaian dan pemaknaan pesan yang melibatkan pengirim, pesan, penerima, dan umpan balik.</li>
       </ul>
       <p>Ciri interaksi: melibatkan lebih dari satu orang, ada komunikasi, memiliki tujuan tertentu, dan berlangsung dalam dimensi waktu. Faktor pendorongnya meliputi imitasi (meniru), sugesti (menerima pengaruh), identifikasi (ingin serupa), simpati (tertarik/ikut merasa), motivasi (dorongan bertindak), dan empati (memahami serta merasakan lebih dalam).</p>
-      <h3>3. Bentuk Interaksi</h3>
+      <p>Contoh sehari-hari meliputi kerja sama dalam tugas kelompok, gotong royong membersihkan lingkungan, diskusi atau musyawarah kelas, serta komunikasi dengan keluarga dan teman.</p>
+      <h3>5. Bentuk Interaksi</h3>
       <ul>
         <li><strong>Asosiatif:</strong> kerja sama (usaha bersama), akomodasi (meredakan pertentangan), asimilasi (peleburan menjadi pola baru), dan akulturasi (menerima unsur luar tanpa menghilangkan ciri asal).</li>
         <li><strong>Disosiatif:</strong> persaingan (mencapai tujuan tanpa kekerasan), kontravensi (sikap menentang di antara persaingan dan konflik terbuka), dan konflik (pertentangan kepentingan).</li>
       </ul>
       <p>Asimilasi didukung pergaulan intensif dan lama, toleransi, keterbukaan, kesempatan seimbang, penghargaan terhadap budaya lain, serta perkawinan campur. Akulturasi mengolah budaya asing tanpa menghilangkan kepribadian budaya asal.</p>
-      <h3>4. Konflik, Status, dan Peran</h3>
+      <h3>6. Konflik, Status, dan Peran</h3>
       <p>Konflik dapat muncul karena perbedaan kepentingan, nilai, atau tujuan. Cara penyelesaiannya dalam bahan ajar meliputi <em>elimination</em> (salah satu pihak mengalah), <em>subjugation/domination</em> (dominasi pihak kuat), <em>majority rule</em> (suara terbanyak), <em>minority consent</em> (penerimaan minoritas), dan integrasi (solusi diterima bersama).</p>
       <p>Status sosial dibedakan menjadi <em>ascribed</em> (diperoleh sejak lahir/keturunan), <em>achieved</em> (diperoleh melalui usaha/prestasi), dan <em>assigned</em> (diberikan karena jasa/kepercayaan). Peran adalah pelaksanaan hak dan kewajiban sesuai status. Jarak Hall: intim 0–45 cm; pribadi 45 cm–1,22 m; sosial 1,22–3,66 m; publik lebih dari 3,66 m.</p>
-      <h3>5. Individu dan Masyarakat</h3>
+      <p>Dalam ruang publik, manusia mempertahankan <em>personal space</em>, yaitu ruang maya sekitar tubuh, serta <em>territory</em> yang dipengaruhi faktor ekonomi dan budaya (Fajriah dkk., 2024).</p>
+      <h3>7. Individu dan Masyarakat</h3>
       <p>Individualisme/liberalisme menekankan kebebasan dan hak individu, sedangkan sosialisme menekankan kepentingan bersama. Kehidupan sosial perlu menimbang kebebasan pribadi sekaligus tanggung jawab terhadap masyarakat.</p>
-      <div class="analogy-box"><strong>Inti bab:</strong> Manusia itu unik, tetapi tidak hidup sendiri; interaksi, norma, status, dan peran membantu mengatur kehidupan bersama.</div>
+      <h3>Rujukan Tambahan Presentasi Kelompok 2</h3>
+      <ul>
+        <li>Sari &amp; Pasaribu (2023), <em>Humans as Individual and Social Beings in Everyday Life</em>, IJOSE.</li>
+        <li>Fajriah dkk. (2024), <em>Peran Manusia sebagai Makhluk Individu dan Makhluk Sosial</em>, Innovative.</li>
+        <li>Anisa dkk. (2025), <em>Hakikat Manusia dan Pendidikan</em>, Jurnal Pendidikan Tambusai.</li>
+        <li>Fauziah dkk. (2025), <em>Hakikat Manusia dan Pendidikan: Perspektif Filosofis, Psikologis, dan Keislaman</em>, Moral.</li>
+      </ul>
+      <div class="analogy-box"><strong>Inti bab:</strong> Manusia unik sebagai individu, tetap membutuhkan orang lain, dan hidup secara multidimensional sehingga aspek fisik, psikologis, sosial, budaya, moral, ekonomi, dan spiritual saling terkait.</div>
     `
   },
   {
     id: 'isbd-bab-4',
     folderId: 'isbd',
     order: 4,
-    title: 'Bab IV: Manusia dan Peradaban',
-    tags: ['materi', 'globalisasi', 'bab-4'],
-    tldr: 'Peradaban berkembang melalui perubahan budaya dan respons masyarakat terhadap tantangan; globalisasi membawa manfaat sekaligus risiko.',
-    snippet: 'Kebudayaan dan peradaban, periodisasi, dinamika budaya, Toynbee, Toffler, globalisasi, dan sikap kritis.',
+    title: 'Bab IV: Manusia, Peradaban, dan Globalisasi Budaya',
+    tags: ['materi', 'peradaban', 'globalisasi-budaya', 'bab-4'],
+    tldr: 'Peradaban berkembang melalui perubahan budaya dan respons masyarakat terhadap tantangan; globalisasi budaya membawa pertukaran lintas negara, manfaat, sekaligus risiko.',
+    snippet: 'Kebudayaan dan peradaban, nilai universal, periodisasi, dinamika budaya, Toynbee, Toffler, faktor dan dampak globalisasi budaya.',
     html: `
       <p><strong>Sumber:</strong> Bahan Ajar Ilmu Sosial dan Budaya Dasar (ISBD) 2025, Sri Mulianingsih, Universitas Gunadarma.</p>
       <h3>1. Kebudayaan dan Peradaban</h3>
       <p>Kebudayaan merupakan hasil cipta, rasa, dan karsa. Dalam pandangan Oswald Spengler, kebudayaan lebih dekat pada sisi batin, nilai, dan gagasan. Peradaban adalah tahap perkembangan kebudayaan yang menunjukkan kemajuan, keteraturan, dan kompleksitas masyarakat. Peradaban bukan hanya benda atau teknologi, melainkan juga kehidupan bersama, aturan, nilai moral, dan tanggung jawab.</p>
       <p><em>Civil society</em> diterjemahkan sebagai masyarakat sipil, masyarakat beradab, masyarakat madani (berkaitan dengan Madinah/<em>madaniyah</em>), atau masyarakat warga.</p>
+      <p>Koentjaraningrat memandang peradaban sebagai bagian kebudayaan yang halus, maju, dan indah, misalnya kesenian, IPTEK, adat kesopanan, serta sistem tata negara. Peradaban memiliki wujud fisik/material berupa gedung, teknologi, dan artefak, serta wujud non-fisik/immaterial berupa hukum, etika publik, moralitas, dan pengetahuan.</p>
+      <p>Dakkar dan Ben Duba (2025) menjelaskan bahwa nilai universal dapat memperkuat martabat manusia, keadilan, toleransi, dan tanggung jawab, sekaligus mendorong dialog antarbudaya yang tetap memperhatikan konteks sejarah dan budaya.</p>
       <h3>2. Perkembangan Sejarah dan Kebudayaan</h3>
       <p>Prasejarah merujuk masa sebelum dikenal tulisan, sedangkan sejarah ditandai adanya peninggalan tulisan. Periodisasi sejarah Indonesia dalam bahan ajar: prasejarah (sebelum pengaruh India), purba (pengaruh India hingga kerajaan/Majapahit), madya (pengaruh Islam), dan baru/modern (pengaruh Barat).</p>
       <p>Dinamika budaya mencakup internalisasi (penanaman nilai ke dalam diri), sosialisasi (belajar menjadi anggota masyarakat), enkulturasi (mempelajari budaya sendiri), difusi (penyebaran unsur budaya), akulturasi, dan asimilasi. Inovasi meliputi <em>discovery</em> (penemuan baru) dan <em>invention</em> (pengembangan atau penerapan penemuan).</p>
@@ -125,10 +150,17 @@ window.UTS_NOTES.push(
         <li><strong>Alvin Toffler, <em>The Third Wave</em>:</strong> Gelombang I (pertanian), Gelombang II (industri), dan Gelombang III (informasi).</li>
       </ul>
       <p><strong>Catatan sumber:</strong> Bahan ajar memuat rentang waktu Gelombang I dan II yang berbeda (800 SM–1500 M / 1500–1970 M dan 1700–1970 M). Perbedaan ini dipertahankan dan tidak diseragamkan.</p>
-      <h3>4. Globalisasi: Dampak dan Sikap</h3>
-      <p>Dampak positif globalisasi meliputi arus informasi dan komunikasi yang cepat, hubungan antarwilayah yang lebih mudah, serta transportasi dan kegiatan ekonomi yang lebih efisien. Dampak negatifnya dapat berupa melemahnya identitas dan tradisi, meningkatnya konsumerisme dan individualisme, eksploitasi alam, serta tergesernya peran manusia oleh mesin/teknologi.</p>
-      <p>Sikap yang dianjurkan adalah kritis: tidak menerima maupun menolak globalisasi secara mutlak, melainkan mengambil manfaat yang sesuai nilai dan kebutuhan masyarakat.</p>
-      <div class="analogy-box"><strong>Inti bab:</strong> Peradaban lahir dari perubahan budaya; peluang globalisasi perlu dimanfaatkan sambil mengelola dampaknya.</div>
+      <h3>4. Globalisasi Budaya</h3>
+      <p>Globalisasi budaya ditandai penyebaran informasi dan tren lintas batas secara cepat serta interaksi yang intens antar-masyarakat. Kemajuan teknologi informasi, internet dan <em>smartphone</em>, media sosial, layanan <em>streaming</em>, perdagangan hiburan lintas negara, pariwisata, migrasi, pertukaran pelajar, dan kerja sama internasional menjadi faktor utamanya.</p>
+      <p><strong>Dampak positif:</strong> informasi dan komunikasi cepat, produk Indonesia berpeluang dikenal dunia, investasi asing dan lapangan kerja dapat bertambah, serta pertumbuhan ekonomi menjadi lebih cepat.</p>
+      <p><strong>Dampak negatif:</strong> identitas dan tradisi dapat melemah, konsumerisme dan individualisme meningkat, sumber alam dieksploitasi, serta peran manusia berpotensi tergeser oleh mesin dan teknologi.</p>
+      <p>Sikap yang dianjurkan adalah kritis: tidak menerima atau menolak globalisasi secara mutlak, melainkan mengambil manfaat yang sesuai nilai dan kebutuhan masyarakat.</p>
+      <h3>Rujukan Presentasi Kelompok 3 dan 5</h3>
+      <ul>
+        <li>Dakkar &amp; Ben Duba (2025), <em>Civilization and Universal Values</em>, IJITSS.</li>
+        <li>Presentasi Kelompok 5 membahas ciri, faktor penyebab, dampak positif, dan dampak negatif globalisasi budaya.</li>
+      </ul>
+      <div class="analogy-box"><strong>Inti bab:</strong> Peradaban adalah fase tinggi kebudayaan yang meliputi wujud fisik dan non-fisik; globalisasi budaya mempercepat pertukaran lintas negara sehingga perlu disikapi kritis.</div>
     `
   },
   {
@@ -175,13 +207,14 @@ window.UTS_NOTES.push(
     html: `
       <p><strong>Sumber:</strong> Bahan Ajar Ilmu Sosial dan Budaya Dasar (ISBD) 2025, Sri Mulianingsih, Universitas Gunadarma.</p>
       <h3>1. Nilai, Moral, dan Etika</h3>
-      <p>Nilai adalah sesuatu yang dianggap penting atau berharga dan memengaruhi pilihan serta tindakan. Menurut pembagian Notonegoro, nilai terdiri atas:</p>
+      <p>Nilai adalah kualitas atau sifat yang membuat sesuatu dianggap berharga, berguna, atau ideal; nilai merupakan makna di balik benda atau tindakan, bukan sekadar benda fisiknya. Menurut pembagian Notonegoro, nilai terdiri atas:
       <ul>
         <li><strong>Material:</strong> berguna bagi jasmani.</li>
         <li><strong>Vital:</strong> berguna untuk melakukan kegiatan.</li>
         <li><strong>Kerohanian:</strong> mencakup kebenaran/akal, keindahan/rasa, kebaikan/kehendak-nurani, dan nilai religius/mutlak.</li>
       </ul>
-      <p><strong>Moral</strong> (Latin <em>mores</em>, adat/kebiasaan) adalah ukuran baik-buruk sebagai pedoman tindakan. <strong>Etika</strong> adalah kajian atau pemikiran tentang nilai dan norma.</p>
+      <p><strong>Moral</strong> (Latin <em>mores</em>, adat/kebiasaan) adalah perwujudan konkret dari nilai baik dan buruk dalam tindakan. Moral berfungsi sebagai pedoman penentu baik-buruk, alat kontrol sosial, penjaga keharmonisan dan kerukunan, serta pembentuk karakter dan integritas. <strong>Etika</strong> adalah kajian atau pemikiran tentang nilai dan norma.</p>
+      <p>Dalam perbandingan budaya Timur dan Barat, budaya Timur cenderung menekankan kolektivisme, harmoni sosial, hierarki, dan tradisi, sedangkan Barat menekankan individualisme, kebebasan pribadi, kesetaraan hak, dan rasionalitas. Titik temu universalnya meliputi kejujuran, keadilan, dan kasih sayang (Salsabila dkk., 2025).</p>
       <h3>2. Norma sebagai Perwujudan Nilai</h3>
       <ol>
         <li><strong>Norma agama:</strong> bersumber dari ajaran agama.</li>
@@ -190,6 +223,8 @@ window.UTS_NOTES.push(
         <li><strong>Norma hukum:</strong> ditetapkan lembaga berwenang dan memiliki sanksi resmi.</li>
       </ol>
       <p>Moral dan hukum berbeda sumber dan sifatnya: moral terutama berkaitan dengan hati nurani dan batiniah, dengan akibat seperti rasa bersalah; hukum ditetapkan lembaga resmi, mengatur perilaku lahiriah, memiliki sanksi resmi, dan berlaku dalam wilayah/sistem hukum tertentu.</p>
+      <p>Hubungan nilai, moral, dan hukum bergerak dari ide menuju aturan tertulis: nilai merupakan ide atau konsep, moral merupakan perwujudan dalam tindakan, dan hukum merupakan aturan resmi yang tertulis. Agama dan moral memberi arah etis agar hukum menjawab kemaslahatan masyarakat melalui keadilan, ketertiban, dan kemanusiaan (Rahmaningsih, 2022).</p>
+      <p>Koentjaraningrat juga melihat lima hakikat nilai menurut konteks kehidupan manusia: hakikat hidup manusia, hakikat karya manusia, kedudukan manusia dalam waktu, hubungan manusia dengan alam, dan hubungan manusia dengan sesama.</p>
       <h3>3. Keadilan, Ketertiban, dan Kesejahteraan</h3>
       <ul>
         <li><strong>Keadilan komutatif:</strong> kesetaraan dalam hubungan timbal balik.</li>
@@ -200,7 +235,13 @@ window.UTS_NOTES.push(
       <h3>4. Fungsi Hukum dan Permasalahannya</h3>
       <p>Hukum berfungsi mengatur ketertiban, menjadi sarana keadilan sosial, mendukung pembangunan, dan menjadi sarana kritik sosial. Problematika yang dibahas meliputi pelanggaran etika/hukum, rendahnya kesadaran, dan lemahnya penegakan hukum. Prinsip <em>equality before the law</em> berarti setiap orang sama di hadapan hukum.</p>
       <p>Isu sosial-budaya dan lintas budaya perlu disikapi dengan nilai kemanusiaan, tanggung jawab, dialog, dan aturan yang adil.</p>
-      <div class="analogy-box"><strong>Inti bab:</strong> Nilai menjadi dasar, moral dan etika mengarahkan, sedangkan norma dan hukum mengatur demi keadilan, ketertiban, serta kesejahteraan.</div>
+      <h3>Rujukan Tambahan Presentasi Kelompok 3</h3>
+      <ul>
+        <li>Dakkar &amp; Ben Duba (2025), <em>Civilization and Universal Values</em>, IJITSS.</li>
+        <li>Salsabila dkk. (2025), <em>Perbandingan Nilai Etika dan Moral dalam Budaya Timur dan Barat</em>, JIWP.</li>
+        <li>Rahmaningsih (2022), <em>Agama dan Moral dalam Pembentukan Substansi dan Struktur Hukum</em>, As-Siyasi.</li>
+      </ul>
+      <div class="analogy-box"><strong>Inti bab:</strong> Nilai menjadi konsep dasar, moral menjadi perilaku nyata, dan hukum mengatur secara tertulis demi keadilan, ketertiban, dan kemanusiaan.</div>
     `
   },
   {
@@ -213,18 +254,33 @@ window.UTS_NOTES.push(
     snippet: 'Ilmu sebagai proses-produk, filsafat ilmu, teknologi, seni, hubungan IPTEKS dengan nilai, dan dampak penyalahgunaannya.',
     html: `
       <p><strong>Sumber:</strong> Bahan Ajar Ilmu Sosial dan Budaya Dasar (ISBD) 2025, Sri Mulianingsih, Universitas Gunadarma.</p>
-      <h3>1. Ilmu Pengetahuan dan Sains</h3>
-      <p>Ilmu sebagai <strong>proses</strong> adalah pencarian melalui pengamatan, penelitian, dan metode ilmiah. Ilmu sebagai <strong>produk</strong> adalah hasil pengetahuan yang disusun secara sistematis. Pengetahuan lebih luas daripada ilmu karena dapat pula berasal dari pengalaman, akal sehat, dan intuisi.</p>
+      <h3>1. Hakikat Sains, Teknologi, dan Seni</h3>
+      <p><strong>Sains</strong> adalah pengetahuan sistematis yang diperoleh melalui observasi empiris dan pengujian objektif. Sains dapat dipahami sebagai proses maupun produk: sebagai proses ia melatih berpikir kritis dan merumuskan hipotesis, sedangkan sebagai produk ia menghasilkan pengetahuan yang teruji secara sistematis.</p>
+      <p><strong>Teknologi</strong> adalah penerapan teori sains menjadi alat atau sistem terapan yang memudahkan kerja manusia dan mempercepat peradaban. Pengembangannya perlu kendali etika, bersifat inklusif, serta memperhatikan dampak ekologis seperti emisi dan limbah.</p>
+      <p><strong>Seni</strong> merupakan wadah ekspresi, estetika, dan identitas budaya lokal. Seni dapat menjadi katalisator imajinasi dalam riset serta sarana komunikasi manusiawi untuk memvisualisasikan data atau gagasan ilmiah yang rumit.</p>
       <p>Tiga aspek filsafat ilmu: <strong>ontologi</strong> (apa objek yang dikaji), <strong>epistemologi</strong> (bagaimana pengetahuan diperoleh), dan <strong>aksiologi</strong> (nilai guna, manfaat, dan tanggung jawab penggunaannya).</p>
       <h3>2. Teknologi dan Seni</h3>
       <p>Teknologi bukan hanya mesin atau perangkat elektronik, tetapi juga cara, proses, dan sistem penerapan pengetahuan untuk membantu manusia. Fenomena teknik menurut Sastrapratedja mencakup rasionalitas, artifisialitas, otomatisme, monisme, universalisme, dan otonomi teknik.</p>
       <p>Seni merupakan ungkapan jiwa dan akal budi yang terkait keindahan; seni menjadi sarana ekspresi dan komunikasi sekaligus bagian dari kebudayaan.</p>
-      <h3>3. IPTEKS dan Nilai</h3>
+      <h3>3. Sinergi dan Keterkaitan IPTEKS</h3>
+      <ol>
+        <li><strong>Fondasi ilmiah:</strong> temuan sains menjadi dasar rekayasa teknologi.</li>
+        <li><strong>Imajinasi kreatif:</strong> seni memunculkan perspektif baru dalam riset.</li>
+        <li><strong>Transformasi budaya:</strong> IPTEKS mengubah persepsi manusia terhadap ruang dan waktu.</li>
+        <li><strong>Harmoni beretika:</strong> sinergi sains, teknologi, dan seni dapat melahirkan solusi berkelanjutan.</li>
+      </ol>
+      <h3>4. IPTEKS dan Nilai</h3>
       <p>Ada pandangan bahwa ilmu pengetahuan bebas nilai atau netral. Pandangan lain menyatakan ilmu dapat netral pada batas tertentu, tetapi penelitian dan penggunaannya tetap perlu mempertimbangkan moral, iman, dan amal. Karena itu, manfaat teknis tidak otomatis membuat suatu penggunaan menjadi bertanggung jawab.</p>
-      <h3>4. Dampak dan Tantangan</h3>
+      <h3>5. Dampak dan Tantangan</h3>
       <p>Penyalahgunaan IPTEK dapat mengubah cara berpikir, organisasi sosial, pekerjaan/industri, serta memicu benturan nilai dan norma. Dampak lain yang dibahas ialah gaya hidup konsumtif, hedonistik, dan materialistik; lunturnya tradisi; kerusakan lingkungan; tekanan hidup mekanistis; masyarakat massa; dehumanisasi; serta <em>transience</em> (kecenderungan serba sementara).</p>
       <p>Di Indonesia, budaya IPTEK dinilai belum merata dan cenderung lebih banyak menjadi pengguna daripada pencipta. Tantangan lainnya mencakup pemanfaatan IPTEK yang belum optimal untuk mengatasi degradasi lingkungan dan bencana, serta kebutuhan memperkuat kualitas SDM dan sinergi kebijakan.</p>
-      <div class="analogy-box"><strong>Inti bab:</strong> Ilmu, teknologi, dan seni memberi kemampuan serta ekspresi, tetapi pengembangannya perlu memperhatikan nilai dan akibat sosialnya.</div>
+      <h3>Rujukan Tambahan Presentasi Kelompok 4</h3>
+      <ul>
+        <li>Ghisleni dkk. (2025), <em>Why science needs art</em>, Frontiers in Bioinformatics.</li>
+        <li>Hidayaturromdhani dkk. (2025), <em>Sains, manusia, teknologi, dan seni</em>, JUNTER.</li>
+        <li>Kartika dkk. (2024), <em>Transformasi perspektif waktu antara manusia, sains, teknologi, dan seni</em>, SAEE.</li>
+      </ul>
+      <div class="analogy-box"><strong>Inti bab:</strong> Sains memahami dunia, teknologi memudahkan hidup, dan seni memberi makna; ketiganya harus selaras dengan etika dan kesadaran ekologis.</div>
     `
   },
   {
@@ -239,7 +295,9 @@ window.UTS_NOTES.push(
       <p><strong>Sumber:</strong> Bahan Ajar Ilmu Sosial dan Budaya Dasar (ISBD) 2025, Sri Mulianingsih, Universitas Gunadarma.</p>
       <h3>1. Lingkungan dan Ekosistem</h3>
       <p>Lingkungan bagi manusia mencakup ruang, benda, daya, keadaan, makhluk hidup, serta manusia dan perilakunya. Ekosistem adalah hubungan timbal balik antara komponen <strong>biotik</strong> (makhluk hidup seperti tumbuhan, hewan, dan manusia) dan <strong>abiotik</strong> (unsur tak hidup seperti tanah, air, udara, dan cahaya).</p>
-      <h3>2. Pengelolaan dan Nilai Lingkungan</h3>
+      <p>Lingkungan terdiri atas tiga komponen: <strong>abiotik</strong> (tanah, air, udara, iklim), <strong>biotik</strong> (flora, fauna, mikroorganisme, manusia), dan <strong>sosial-budaya</strong> (pola perilaku manusia yang memengaruhi ekosistem). Nugroho (2025) mengutip gagasan metafisika Whitehead bahwa alam bukan objek pasif, melainkan jejaring hidup yang saling bergantung dengan manusia. Richardson (2026) menggambarkan bahwa urbanisasi dan gaya hidup antroposentris selama dua abad telah menjauhkan kesadaran manusia dari alam.</p>
+      <h3>2. Makna dan Nilai Lingkungan</h3>
+      <p>Lingkungan bermakna sebagai sumber kehidupan (udara, air, pangan, energi), ruang berbudaya dan peradaban, penopang kesehatan fisik dan mental, serta tanggung jawab etis yang menggeser hubungan manusia dari sekadar eksploitasi menuju keberlanjutan.</p>
       <p>Peran masyarakat dalam pengelolaan lingkungan mencakup meningkatkan kemandirian dan keberdayaan, mengembangkan kepeloporan serta ketanggapan, memberikan saran/pendapat, dan melaporkan masalah lingkungan.</p>
       <ul>
         <li><strong>Nilai ekonomi:</strong> lingkungan menyediakan sumber daya.</li>
@@ -256,7 +314,12 @@ window.UTS_NOTES.push(
       <p>Problematika lingkungan meliputi pencemaran air, udara, dan tanah; kerusakan hutan, DAS, dan pesisir; erosi, banjir, dan longsor; penipisan ozon dan efek rumah kaca; serta penyakit terkait lingkungan.</p>
       <h3>5. Isu Global</h3>
       <p>Isu lingkungan dan kemanusiaan global mencakup kekurangan pangan dan air bersih, polusi, perubahan iklim, kemiskinan, konflik/perang, dan wabah. Angka statistik yang tercantum dalam bahan ajar merupakan data historis, bukan gambaran data terkini.</p>
-      <div class="analogy-box"><strong>Inti bab:</strong> Manusia bergantung pada lingkungan alam dan sosial; partisipasi serta tanggung jawab bersama diperlukan untuk menjaga kesejahteraan.</div>
+      <h3>Rujukan Tambahan Presentasi Kelompok 4</h3>
+      <ul>
+        <li>Nugroho (2025), <em>Membenahi hubungan manusia dengan lingkungan hidup dalam perspektif metafisika Whitehead</em>, JFI.</li>
+        <li>Richardson (2026), <em>The human-nature relationship across two centuries</em>, Sustainability Science.</li>
+      </ul>
+      <div class="analogy-box"><strong>Inti bab:</strong> Manusia adalah bagian dari jejaring hidup bersama alam; pengelolaan, partisipasi, dan tanggung jawab ekologis menjadi kunci kesejahteraan berkelanjutan.</div>
     `
   }
 );
