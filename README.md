@@ -1,4 +1,4 @@
-# Catatan UTS — Workspace Belajar (8 Matkul)
+# Catatan UTS — Workspace Belajar (9 Matkul)
 
 Web catatan kuliah dengan tampilan 3 panel ala Evernote dan pengelompokan folder matkul ala Google Drive. Dibuat statis (HTML/CSS/JS murni) agar bisa di-deploy gratis di **GitHub Pages**.
 
@@ -20,7 +20,7 @@ Web catatan kuliah dengan tampilan 3 panel ala Evernote dan pengelompokan folder
 ## Cara Menambah atau Mengubah Materi
 
 1. **Tambah folder matkul baru:** Buka `data/folders.js`, tambahkan `{ id: 'kode-matkul', name: 'Nama Matkul' }`.
-2. **Tambah/edit catatan:** Buat file baru di `data/` (atau edit file yang sudah ada), lalu daftarkan `<script src="./data/nama-file.js"></script>` di bagian bawah `index.html` sebelum `js/app.js`.
+2. **Tambah/edit catatan:** Buat file baru di `data/` (atau edit file yang sudah ada), lalu daftarkan `<script src="./data/nama-file.js"></script>` di bagian bawah `index.html` sebelum `js/app.js`. Materi ISBD (Bu Sri), Bab I–VIII, tersedia di `data/notes-isbd.js`.
 
 ## Cara Deploy Gratis ke GitHub Pages
 

@@ -14,8 +14,15 @@
           const raw = window.localStorage.getItem(KEY_STATE);
           if (raw) {
             const parsed = JSON.parse(raw);
+            const savedFolders = Array.isArray(parsed.folders) ? parsed.folders : [];
+            const folders = defaultFolders.map(function (folder) {
+              return savedFolders.find(function (saved) { return saved.id === folder.id; }) || folder;
+            });
+            savedFolders.forEach(function (folder) {
+              if (!folders.some(function (item) { return item.id === folder.id; })) folders.push(folder);
+            });
             return {
-              folders: Array.isArray(parsed.folders) && parsed.folders.length ? parsed.folders : defaultFolders.slice(),
+              folders: folders,
               customNotes: Array.isArray(parsed.customNotes) ? parsed.customNotes : [],
               starred: Array.isArray(parsed.starred) ? parsed.starred : ['kti-c-map', 'dc-kisi'],
               mastered: Array.isArray(parsed.mastered) ? parsed.mastered : [],

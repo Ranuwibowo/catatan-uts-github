@@ -8,7 +8,8 @@ window.UTS_FOLDERS = [
         { id: 'mtk', name: 'Matematika (Bu Alona)' },
         { id: 'algo', name: 'Algoritma 1A, 1B & 1C' },
         { id: 'kti-b', name: 'KTI B (Bu Eka)' },
-        { id: 'fisika', name: 'Fisika Dasar (Pak Ario)' }
+        { id: 'fisika', name: 'Fisika Dasar (Pak Ario)' },
+        { id: 'isbd', name: 'ISBD (Bu Sri)' }
       ];
 
 // Data simulasi toolbar Font MS Word (KTI C No. 18)
